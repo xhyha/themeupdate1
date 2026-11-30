@@ -1,0 +1,288 @@
+{
+  "clock_sleep": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935270235,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/clock_sleep_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "clock_paw": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935274268,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/clock_paw_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "clock_bone": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935278283,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/clock_bone_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "clock_house": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935282293,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/clock_house_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "weather_sun": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935286303,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/weather_sun_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "weather_rain": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935290315,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/weather_rain_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "music_headset": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1794935294325,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/music_headset_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "clock_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1794935298335,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/clock_tall_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "weather_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1794935302344,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/weather_tall_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "gallery_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1794935306353,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/gallery_tall_00001_.png"
+    ],
+    "seconds": 4.2
+  },
+  "dragon_bronze": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795578379556,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/dragon_bronze_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "dragon_silver": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795578383589,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/dragon_silver_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "dragon_gold": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795578387599,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/dragon_gold_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "trait_banner": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795578391609,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/trait_banner_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "coin_gold": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795578395619,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/coin_gold_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "item_potion": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795578399629,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/item_potion_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "arena_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1795621701458,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/arena_tall_00001_.png"
+    ],
+    "seconds": 4.5
+  },
+  "battle_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1795621705989,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/battle_tall_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "rest_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1795578412114,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/rest_tall_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "score_bronze": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795621677368,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/score_bronze_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "score_silver": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795621681402,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/score_silver_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "score_gold": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795621685413,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/score_gold_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "mole_sleep": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795621689425,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/mole_sleep_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "mole_nurse": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795621693436,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/mole_nurse_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "item_hammer": {
+    "size": [
+      640,
+      640
+    ],
+    "seed": 1795621697447,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/item_hammer_00001_.png"
+    ],
+    "seconds": 4.0
+  },
+  "night_tall": {
+    "size": [
+      640,
+      1280
+    ],
+    "seed": 1795621710000,
+    "outputs": [
+      "/root/ComfyUI/output/cards/master/night_tall_00001_.png"
+    ],
+    "seconds": 4.0
+  }
+}

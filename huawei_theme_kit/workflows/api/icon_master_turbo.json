@@ -1,0 +1,104 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "QwenImage21Cache",
+    "inputs": {
+      "device": "auto",
+      "dtype": "default",
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "prompt": "可爱狗狗毛绒主题应用图标，微信 WeChat 图标概念：狗狗对话。两枚圆滚滚的对话气泡上下叠合，气泡上立着两只垂下的狗狗耳朵。\n统一设计语言：圆角方形 squircle 底座，薄荷绿与奶白，奶油黄点缀，软萌 3D 渲染质感，奶油质感圆润倒角，Q 版比例，柔和均匀光照，治愈系马卡龙配色，超精细细节。\n纯色背景，图标居中，无文字，无字母，无数字，无 logo，无水印。",
+      "negative_prompt": "低分辨率，低画质，模糊，噪点，过曝，色彩浑浊，构图混乱，文字，字母，数字，水印，签名，多余装饰，变形，AI 感，塑料感，脏边，裁切",
+      "resolution": 1024,
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 0,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "4",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "5",
+        1
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "icons/master/icon_master_turbo",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

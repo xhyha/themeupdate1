@@ -1,0 +1,92 @@
+[
+  {
+    "key": "custom_2772x1344",
+    "label": "自定义",
+    "size": [
+      2772,
+      1344
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2772x1344_2772x1344.jpg",
+    "bytes": 430961
+  },
+  {
+    "key": "custom_2848x1312",
+    "label": "自定义",
+    "size": [
+      2848,
+      1312
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2848x1312_2848x1312.jpg",
+    "bytes": 423277
+  },
+  {
+    "key": "custom_2720x1260",
+    "label": "自定义",
+    "size": [
+      2720,
+      1260
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2720x1260_2720x1260.jpg",
+    "bytes": 399729
+  },
+  {
+    "key": "custom_2700x1224",
+    "label": "自定义",
+    "size": [
+      2700,
+      1224
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2700x1224_2700x1224.jpg",
+    "bytes": 383816
+  },
+  {
+    "key": "custom_2496x2224",
+    "label": "自定义",
+    "size": [
+      2496,
+      2224
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2496x2224_2496x2224.jpg",
+    "bytes": 686765
+  },
+  {
+    "key": "custom_2208x2480",
+    "label": "自定义",
+    "size": [
+      2208,
+      2480
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2208x2480_2208x2480.jpg",
+    "bytes": 722584
+  },
+  {
+    "key": "custom_2790x1188",
+    "label": "自定义",
+    "size": [
+      2790,
+      1188
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2790x1188_2790x1188.jpg",
+    "bytes": 378523
+  },
+  {
+    "key": "custom_2640x1208",
+    "label": "自定义",
+    "size": [
+      2640,
+      1208
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_2640x1208_2640x1208.jpg",
+    "bytes": 375091
+  },
+  {
+    "key": "custom_1080x2340",
+    "label": "自定义",
+    "size": [
+      1080,
+      2340
+    ],
+    "file": "output/deliver/wallpaper_sizes_ski/custom_1080x2340_1080x2340.jpg",
+    "bytes": 357020
+  }
+]

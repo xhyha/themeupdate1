@@ -1,0 +1,92 @@
+[
+  {
+    "id": "bone_plush_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/bone_plush_00001_.png",
+    "size": [
+      800,
+      491
+    ],
+    "bg": [
+      241,
+      44,
+      171
+    ],
+    "coverage": 0.554,
+    "bytes": 475068
+  },
+  {
+    "id": "collar_bell_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/collar_bell_00001_.png",
+    "size": [
+      673,
+      705
+    ],
+    "bg": [
+      240,
+      46,
+      162
+    ],
+    "coverage": 0.443,
+    "bytes": 888479
+  },
+  {
+    "id": "doghouse_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/doghouse_00001_.png",
+    "size": [
+      764,
+      779
+    ],
+    "bg": [
+      251,
+      29,
+      186
+    ],
+    "coverage": 0.624,
+    "bytes": 1060485
+  },
+  {
+    "id": "paw_peach_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/paw_peach_00001_.png",
+    "size": [
+      800,
+      714
+    ],
+    "bg": [
+      248,
+      68,
+      177
+    ],
+    "coverage": 0.625,
+    "bytes": 834440
+  },
+  {
+    "id": "puppy_corgi_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/puppy_corgi_00001_.png",
+    "size": [
+      607,
+      694
+    ],
+    "bg": [
+      252,
+      30,
+      169
+    ],
+    "coverage": 0.557,
+    "bytes": 716997
+  },
+  {
+    "id": "puppy_golden_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/puppy_golden_00001_.png",
+    "size": [
+      662,
+      786
+    ],
+    "bg": [
+      249,
+      40,
+      168
+    ],
+    "coverage": 0.59,
+    "bytes": 909891
+  }
+]

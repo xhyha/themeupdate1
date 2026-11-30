@@ -1,0 +1,151 @@
+# 30 个第三方应用图标概念（锤锤乐 · 打地鼠可爱风格 · HarmonyOS 5/6：256×256 PNG）
+#
+# IP 说明：打地鼠为公有领域经典玩法；全部地鼠/锤子/草地形象为原创生成，
+# 不包含任何游戏厂商 IP 角色、logo、名称；仅供个人主题设计练习。
+
+style: |
+  可爱打地鼠游戏风格应用图标，{app}。{motif}。
+  统一设计语言：圆墩地鼠形象（深棕绒毛、粉鼻、奶油肚皮）或相关游戏道具，
+  Q 版大头比例，游戏元素点缀（迷你木锤、草地洞口、金星、计分牌、草地纹理），，
+  {palette}，软糖质感 3D 渲染，柔光，居中构图，超精细细节。
+  纯色柔和背景，图标居中，无文字，无水印。
+
+negative: >
+  低分辨率，低画质，模糊，噪点，过曝，构图混乱，文字，字母，数字，水印，
+  签名，多余装饰，变形，恐怖，写实，脏边，裁切，多个主体，透视错误
+
+palettes:
+  meadow: 奶油草绿与暖棕，粉色花瓣点缀
+  sunset: 晚霞橙与奶白，金色星光点缀
+  sky:    天空蓝与奶白，白云点缀
+  candy:  糖果粉与奶白，彩虹糖点缀
+  night:  星夜蓝与暖黄，萤光点缀
+  arcane: 奥术蓝与奶白，水晶紫点缀
+  arcane_purple: 奥术紫与奶白，星光粉点缀
+  butter: 奶油黄与浅棕，焦糖点缀
+  ember:  热血红与奶白，金色纹章点缀
+  gold:   香槟金与奶白，蓝色宝石点缀
+  mint:   薄荷绿与奶白，巧克力豆点缀
+  vanilla: 香草黄与奶白，焦糖淋面
+
+icons:
+  - id: wechat
+    app: 微信
+    palette: meadow
+    motif: 圆墩信使地鼠举着木牌对话气泡，气泡上停着一只小蝴蝶
+  - id: qq
+    app: QQ
+    palette: sky
+    motif: 圆胖地鼠企鹅队友戴星星围巾，举着小盾牌
+  - id: alipay
+    app: 支付宝
+    palette: gold
+    motif: 地鼠守卫坐在金币堆上，怀里抱着发光金币
+  - id: taobao
+    app: 淘宝
+    palette: sunset
+    motif: 地鼠商人推着装满迷你宝箱的草地小推车
+  - id: jd
+    app: 京东
+    palette: sunset
+    motif: 地鼠快递员背着大锤形状的包裹，戴报童帽
+  - id: douyin
+    app: 抖音
+    palette: night
+    motif: 聚光灯下的地鼠舞者，身边飞舞发光音符
+  - id: kuaishou
+    app: 快手
+    palette: meadow
+    motif: 圆墩地鼠摄影师举着老式摄影机，头顶补光灯
+  - id: xiaohongshu
+    app: 小红书
+    palette: candy
+    motif: 地鼠博主翻开草地攻略手册，旁边散落花瓣
+  - id: bilibili
+    app: 哔哩哔哩
+    palette: sky
+    motif: 地鼠看着圆角小电视，屏幕里播放打地鼠画面，电视上有猫耳天线
+  - id: weibo
+    app: 微博
+    palette: sunset
+    motif: 地鼠举着小喇叭播报，声波化作星星飞出
+  - id: baidu
+    app: 百度
+    palette: meadow
+    motif: 地鼠侦探举着放大镜研究洞口，旁边有爪印线索
+  - id: amap
+    app: 高德地图
+    palette: mint
+    motif: 地鼠探险家展开发光地图，地图上有洞口标记
+  - id: meituan
+    app: 美团
+    palette: candy
+    motif: 地鼠厨师端着能量胡萝卜餐盘，厨师帽歪戴
+  - id: dianping
+    app: 大众点评
+    palette: sunset
+    motif: 地鼠美食家举着放大镜看一根金色胡萝卜
+  - id: ctrip
+    app: 携程
+    palette: sky
+    motif: 背行囊的地鼠站在草地上，头顶纸飞机环绕
+  - id: rail12306
+    app: 铁路 12306
+    palette: arcane
+    motif: 地鼠列车长吹哨，身后小火车冒着云朵烟
+  - id: dingtalk
+    app: 钉钉
+    palette: meadow
+    motif: 地鼠号角手吹响金色号角，号角飞出小闪电
+  - id: tencentmeeting
+    app: 腾讯会议
+    palette: arcane
+    motif: 军师地鼠围着水晶圆桌，桌上浮着全息地图
+  - id: wps
+    app: WPS
+    palette: vanilla
+    motif: 文书地鼠用尾巴卷着羽毛笔写战绩卷轴
+  - id: neteasemusic
+    app: 网易云音乐
+    palette: arcane_purple
+    motif: 音乐地鼠拉着迷你小提琴，琴弓划出星光
+  - id: qqmusic
+    app: QQ 音乐
+    palette: mint
+    motif: 地鼠敲着木琴，琴键上跳出彩色音符
+  - id: iqiyi
+    app: 爱奇艺
+    palette: arcane_purple
+    motif: 观影地鼠抱着爆米花桶看水晶球里的画面
+  - id: tencentvideo
+    app: 腾讯视频
+    palette: ember
+    motif: 电影地鼠举着大桶爆米花看草幕电影
+  - id: youku
+    app: 优酷
+    palette: mint
+    motif: 地鼠坐在 VIP 座椅上看魔镜播放画面
+  - id: zhihu
+    app: 知乎
+    palette: arcane
+    motif: 学者地鼠戴眼镜在古董石碑前思考，石碑刻着问号纹章
+  - id: toutiao
+    app: 今日头条
+    palette: ember
+    motif: 小记者飞鸟举着号外报纸俯冲降落，报纸印爪印头条
+  - id: pinduoduo
+    app: 拼多多
+    palette: candy
+    motif: 三只圆墩地鼠小胖墩叠罗汉，最上面举着金币
+  - id: didi
+    app: 滴滴出行
+    palette: butter
+    motif: 地鼠司机开锤形小木车，车头挂着星星挂饰
+  - id: honorofkings
+    app: 王者荣耀
+    palette: ember
+    motif: 冠军地鼠高举金色大锤奖杯，奖杯撒出星星
+  - id: yuanmeng
+    app: 元梦之星
+    palette: arcane_purple
+    motif: 梦境地鼠睡在弯月上，月亮挂满小星星

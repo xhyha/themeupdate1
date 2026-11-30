@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>打地鼠 · 萌系解压小游戏</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; user-select: none;
+      -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+  body { background: #101418; color: #e8eaed; padding: 30px;
+         font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+  h1 { font-size: 24px; font-weight: 600; }
+  .sub { color: #9aa0a6; margin: 8px 0 26px; font-size: 13px; line-height: 1.7; }
+  .row { display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start; }
+  .phone { width: 370px; height: 780px; border-radius: 42px; padding: 10px;
+           background: #1c2126; box-shadow: 0 22px 55px rgba(0,0,0,.55);
+           position: relative; overflow: hidden; flex: none; }
+  .screen { position: absolute; inset: 10px; border-radius: 34px; overflow: hidden;
+            background-size: cover; background-position: center; cursor: pointer; }
+  .screen.whacked { animation: shake .18s ease; }
+  @keyframes shake {
+    0%,100% { transform: translate(0,0); }
+    30% { transform: translate(-3px,2px); }
+    60% { transform: translate(3px,-2px); }
+  }
+  .hud { position: absolute; top: 16px; left: 18px; right: 18px; display: flex;
+         justify-content: space-between; z-index: 10; pointer-events: none; }
+  .hud div { background: rgba(0,0,0,.38); border-radius: 14px; padding: 6px 14px;
+             font-size: 15px; font-weight: 600; color: #fff; }
+  .hud span { color: #ffd75e; }
+  .combo { position: absolute; top: 130px; width: 100%; text-align: center;
+           font-size: 26px; font-weight: 800; color: #ffd75e;
+           text-shadow: 0 2px 8px rgba(0,0,0,.45); z-index: 10;
+           pointer-events: none; opacity: 0; transition: opacity .2s; }
+  .combo.show { opacity: 1; animation: comboPop .4s ease; }
+  @keyframes comboPop { 0% { transform: scale(.6); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
+  /* 地洞 */
+  .hole { position: absolute; width: 150px; height: 96px; z-index: 2; }
+  .hole .back { position: absolute; inset: 0; border-radius: 50%;
+                background: radial-gradient(ellipse at center,
+                  #4a3421 0%, #5d4327 55%, #7a5a35 78%, transparent 82%); }
+  .hole .rim { position: absolute; inset: -12px; border-radius: 50%;
+               background: radial-gradient(ellipse at center, transparent 58%,
+                 rgba(255,255,255,.22) 66%, rgba(158,196,88,.55) 74%,
+                 rgba(110,150,60,.5) 82%, transparent 90%); }
+  /* 地鼠 */
+  .mole { position: absolute; width: 118px; left: 16px; bottom: 8px;
+          transform: translateY(105%); transition: transform .16s cubic-bezier(.2,1.4,.4,1);
+          z-index: 3; pointer-events: none; }
+  .mole.up { transform: translateY(6%); }
+  .mole.gold { filter: drop-shadow(0 0 14px rgba(255,215,94,.85)); }
+  /* 锤子 */
+  .hammer { position: absolute; z-index: 20; pointer-events: none;
+            font-size: 44px; transform: rotate(-40deg);
+            animation: whack .3s ease forwards; }
+  @keyframes whack {
+    0% { transform: rotate(-70deg) scale(.7); opacity: 0; }
+    35% { transform: rotate(-15deg) scale(1.15); opacity: 1; }
+    60% { transform: rotate(-45deg) scale(1); }
+    100% { transform: rotate(-45deg) scale(1); opacity: 0; }
+  }
+  .hit { position: absolute; z-index: 15; pointer-events: none; font-size: 22px;
+         font-weight: 800; color: #ffd75e; text-shadow: 0 2px 6px rgba(0,0,0,.4);
+         animation: hitfloat .6s ease-out forwards; }
+  @keyframes hitfloat {
+    0% { transform: translateY(0) scale(.7); opacity: 0; }
+    30% { opacity: 1; }
+    100% { transform: translateY(-46px) scale(1.15); opacity: 0; }
+  }
+  .star { position: absolute; z-index: 14; pointer-events: none; font-size: 17px;
+          animation: starfly .7s ease-out forwards; }
+  @keyframes starfly {
+    0% { transform: translate(0,0) scale(.4); opacity: 1; }
+    100% { transform: translate(var(--dx), var(--dy)) rotate(160deg) scale(1.2); opacity: 0; }
+  }
+  .start { position: absolute; inset: 0; z-index: 30; display: flex; flex-direction: column;
+           align-items: center; justify-content: center; gap: 16px;
+           background: rgba(10,14,10,.55); backdrop-filter: blur(4px); }
+  .start.hidden { display: none; }
+  .start button { font-size: 18px; font-weight: 700; color: #243318;
+                  background: linear-gradient(180deg,#ffe98a,#ffc94d);
+                  border: none; border-radius: 999px; padding: 14px 44px;
+                  cursor: pointer; box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+  .start .tip { color: #fff; font-size: 14px; opacity: .92; text-align: center;
+                line-height: 1.8; }
+  .cap { margin-top: 12px; font-size: 14px; color: #c8ccd0; text-align: center;
+         line-height: 1.7; }
+  .cap b { display: block; color: #e8eaed; font-size: 15px; margin-bottom: 2px; }
+  .panel { margin-top: 34px; background: #161b20; border-radius: 20px; padding: 22px; }
+  .panel h2 { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
+  .panel p { color: #9aa0a6; font-size: 13px; line-height: 1.9; }
+  .pass { color: #7ee2a8; font-weight: 600; }
+  .sizes { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+           gap: 10px; }
+  .sizes div { background: #1d2329; border-radius: 10px; padding: 9px 12px;
+               font-size: 12px; color: #c8ccd0; display: flex; justify-content: space-between; }
+  .sizes span { color: #7ea2d8; }
+</style>
+</head>
+<body>
+  <h1>打地鼠 · 萌系解压小游戏主题</h1>
+  <div class="sub">可爱的毛绒地鼠主题 × 真实可玩的打地鼠交互 · 全部素材本地 AI 原创生成，已通过 IP 版权自动审核<br>
+  演示规则：地鼠冒头后限时点击 = 锤击 +10 分；金色皇冠地鼠 = 双倍分；连击越快分数越高</div>
+
+  <div class="row">
+    <div>
+      <div class="phone">
+        <div class="screen" id="game" style="background-image:url('assets_whack/wall.jpg')">
+          <div class="status" style="display:flex;justify-content:space-between;padding:14px 20px 0;color:#fff;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.4)">
+            <span>12:30</span><span>▮▮ ᯤ ▉</span></div>
+          <div class="hud"><div>得分 <span id="score">0</span></div><div>连击 <span id="combo">0</span></div><div>剩余 <span id="time">30</span>s</div></div>
+          <div class="combo" id="comboPop">连击 x2!</div>
+          <div class="start" id="startPanel">
+            <button onclick="startGame()">开始游戏</button>
+            <div class="tip">地鼠冒头时点击它<br>金色皇冠地鼠 = 双倍分</div>
+          </div>
+        </div>
+      </div>
+      <div class="cap"><b>打地鼠 · 可玩 demo</b>真实游戏交互，30 秒一局</div>
+    </div>
+
+    <div>
+      <div class="phone">
+        <div class="screen" style="background-image:url('assets_whack/wall.jpg')">
+          <div class="status"><span>12:30</span><span>▮▮ ᯤ ▉</span></div>
+          <div class="clock" style="position:absolute;bottom:130px;left:26px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)">
+            <div style="font-size:56px;font-weight:300">12:30</div>
+            <div style="font-size:15px;opacity:.92;margin-top:4px">11月19日 星期四</div>
+          </div>
+        </div>
+      </div>
+      <div class="cap"><b>锁屏壁纸</b>安全区构图：主体中下，上方留白给时钟</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>华为全系机型尺寸适配（自动导出）</h2>
+    <div class="sizes" id="sizeList"></div>
+    <p style="color:#9aa0a6;font-size:12px;margin-top:12px">母版 1088×2336（安全区构图）→ 等比放大 + 安全区居中裁切 → 覆盖直板旗舰 / 折叠屏内外屏 / 小屏 / 平板 / 表盘。</p>
+  </div>
+
+<script>
+  // ---------- 游戏状态 ----------
+  let score = 0, combo = 0, lastHit = 0, timeLeft = 30, playing = false;
+  let spawnTimer = null, tickTimer = null;
+
+  const holes = [
+    { x: 22, y: 150 }, { x: 178, y: 190 }, { x: 268, y: 130 },
+    { x: 30,  y: 330 }, { x: 200, y: 360 }, { x: 92,  y: 500 },
+  ];
+  const game = document.getElementById('game');
+
+  function spawnMole() {
+    if (!playing) return;
+    const h = holes[Math.floor(Math.random() * holes.length)];
+    const gold = Math.random() < 0.18;
+    const el = document.createElement('img');
+    el.src = gold ? 'assets_whack/mole_happy.png' : 'assets_whack/mole_normal.png';
+    el.className = 'mole' + (gold ? ' gold' : '');
+    el.style.left = h.x + 'px';
+    el.style.top = (h.y - 96) + 'px';
+    el.dataset.points = gold ? '20' : '10';
+    let hit = false;
+    el.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (hit) return;
+      hit = true;
+      el.src = 'assets_whack/mole_bonked.png';
+      const pts = (+el.dataset.points) * (1 + Math.min(combo, 5) * 0.1);
+      score += Math.round(pts);
+      const now = Date.now();
+      combo = (now - lastHit < 1400) ? combo + 1 : 1;
+      lastHit = now;
+      document.getElementById('score').textContent = score;
+      document.getElementById('combo').textContent = combo;
+      if (combo >= 2) {
+        const cp = document.getElementById('comboPop');
+        cp.textContent = '连击 x' + combo + '!';
+        cp.classList.remove('show'); void cp.offsetWidth; cp.classList.add('show');
+        setTimeout(() => cp.classList.remove('show'), 500);
+      }
+      showHit(e.clientX - r.left, e.clientY - r.top, Math.round(pts));
+      stars(e.clientX - r.left, e.clientY - r.top);
+      setTimeout(() => { el.style.transform = 'translateY(105%)'; }, 260);
+      setTimeout(() => el.remove(), 480);
+    });
+    game.appendChild(el);
+    requestAnimationFrame(() => el.classList.add('up'));
+    setTimeout(() => { if (el.parentNode) { el.style.transform = 'translateY(105%)';
+      setTimeout(() => el.remove(), 250); } }, 850 + Math.random() * 400);
+  }
+  function showHit(x, y, pts) {
+    const s = document.createElement('div');
+    s.className = 'hit'; s.textContent = '+' + pts;
+    s.style.left = x + 'px'; s.style.top = y + 'px';
+    game.appendChild(s); setTimeout(() => s.remove(), 650);
+  }
+  function stars(x, y) {
+    for (let i = 0; i < 4; i++) {
+      const st = document.createElement('div');
+      st.className = 'star'; st.textContent = '⭐';
+      st.style.left = x + 'px'; st.style.top = y + 'px';
+      st.style.setProperty('--dx', (Math.random()*90-45)+'px');
+      st.style.setProperty('--dy', (Math.random()*80-30)+'px');
+      game.appendChild(st); setTimeout(() => st.remove(), 750);
+    }
+  }
+  function startGame() {
+    document.getElementById('startPanel').style.display = 'none';
+    playing = true; score = 0; combo = 0; timeLeft = 30;
+    document.getElementById('score').textContent = 0;
+    document.getElementById('time').textContent = 30;
+    tickTimer = setInterval(() => {
+      timeLeft--; document.getElementById('time').textContent = timeLeft;
+      if (timeLeft <= 0) {
+        clearInterval(tickTimer); clearInterval(spawnTimer); playing = false;
+        alert('时间到！最终得分：' + score);
+      }
+    }, 1000);
+    spawnTimer = setInterval(spawnMole, 850);
+    setTimeout(spawnMole, 300);
+  }
+  // 桌面点击 = 锤子挥动特效
+  game.addEventListener('click', (e) => {
+    if (!playing) return;
+    const r = game.getBoundingClientRect();
+    const h = document.createElement('div');
+    h.className = 'hammer'; h.textContent = '🔨';
+    h.style.left = (e.clientX - r.left - 22) + 'px';
+    h.style.top = (e.clientY - r.top - 48) + 'px';
+    game.appendChild(h); setTimeout(() => h.remove(), 320);
+  });
+
+  // ---------- 尺寸清单渲染 ----------
+  const SIZES = [
+    ["Mate 60 Pro","2772×1344"],["Pura 90 Pro","2848×1312"],["Mate 60","2720×1260"],
+    ["Pura 90","2640×1208"],["nova 13 Pro","2776×1224"],["nova 12","2712×1224"],
+    ["nova 11","2664×1200"],["Pocket 2","2790×1188"],["Mate X5/X6 内屏","2496×2224"],
+    ["Mate X5 外屏","2208×2480"],["畅享 70","1600×720"],["MatePad Pro 12.2","2800×1840"],
+    ["MatePad Air","3000×1960"],["WATCH GT5 表盘","466×466"]
+  ];
+  document.getElementById('sizeList').innerHTML =
+    SIZES.map(s => `<div>${s[0]}<span>${s[1]}</span></div>`).join('');
+</script>
+</body>
+</html>

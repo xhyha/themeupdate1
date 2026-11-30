@@ -1,0 +1,92 @@
+[
+  {
+    "id": "candy_cane_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/candy_cane_00001_.png",
+    "size": [
+      349,
+      705
+    ],
+    "bg": [
+      46,
+      222,
+      16
+    ],
+    "coverage": 0.426,
+    "bytes": 307552
+  },
+  {
+    "id": "cupcake_cherry_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/cupcake_cherry_00001_.png",
+    "size": [
+      502,
+      800
+    ],
+    "bg": [
+      52,
+      217,
+      8
+    ],
+    "coverage": 0.473,
+    "bytes": 305923
+  },
+  {
+    "id": "donut_strawberry_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/donut_strawberry_00001_.png",
+    "size": [
+      710,
+      672
+    ],
+    "bg": [
+      61,
+      216,
+      24
+    ],
+    "coverage": 0.609,
+    "bytes": 595876
+  },
+  {
+    "id": "gummy_bear_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/gummy_bear_00001_.png",
+    "size": [
+      475,
+      708
+    ],
+    "bg": [
+      29,
+      221,
+      6
+    ],
+    "coverage": 0.667,
+    "bytes": 448418
+  },
+  {
+    "id": "lollipop_spiral_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/lollipop_spiral_00001_.png",
+    "size": [
+      488,
+      800
+    ],
+    "bg": [
+      24,
+      208,
+      0
+    ],
+    "coverage": 0.442,
+    "bytes": 285349
+  },
+  {
+    "id": "macaron_stack_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/macaron_stack_00001_.png",
+    "size": [
+      664,
+      775
+    ],
+    "bg": [
+      41,
+      219,
+      19
+    ],
+    "coverage": 0.748,
+    "bytes": 573582
+  }
+]

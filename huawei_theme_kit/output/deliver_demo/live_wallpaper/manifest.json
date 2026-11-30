@@ -1,0 +1,42 @@
+[
+  {
+    "source": "/root/ComfyUI/output/video/live_wallpaper_5b_raw_00001_.mp4",
+    "deliver": "output/deliver_demo/live_wallpaper/live_wallpaper_5b_raw_00001_1080x2340.mp4",
+    "crf": 30,
+    "width": 1080,
+    "height": 2340,
+    "fps": 30.0,
+    "duration": 18.0,
+    "bytes": 14542130
+  },
+  {
+    "source": "/root/ComfyUI/output/video/live_wallpaper_5b_raw_00001_.mp4",
+    "deliver": "output/deliver_demo/live_wallpaper/live_wallpaper_5b_raw_00001_1080x2340.mp4",
+    "crf": 24,
+    "width": 1080,
+    "height": 2340,
+    "fps": 30.0,
+    "duration": 18.0,
+    "bytes": 17466784
+  },
+  {
+    "source": "/root/ComfyUI/output/video/live_wallpaper_5b_raw_00001_.mp4",
+    "deliver": "output/deliver_demo/live_wallpaper/live_wallpaper_5b_raw_00001_1080x2340.mp4",
+    "crf": 24,
+    "width": 1080,
+    "height": 2340,
+    "fps": 30.0,
+    "duration": 18.0,
+    "bytes": 19699960
+  },
+  {
+    "source": "/root/ComfyUI/output/video/live_wallpaper_5b_raw_00001_.mp4",
+    "deliver": "output/deliver_demo/live_wallpaper/live_wallpaper_5b_raw_00001_1080x2340.mp4",
+    "crf": 22,
+    "width": 1080,
+    "height": 2340,
+    "fps": 30.0,
+    "duration": 18.0,
+    "bytes": 15749566
+  }
+]

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>毛绒熊猫滑雪 · 交互演示</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; user-select: none;
+      -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+  body { background: linear-gradient(180deg, #0c1826 0%, #12203a 100%);
+         color: #e8eaed; padding: 30px;
+         font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+  h1 { font-size: 24px; font-weight: 600; }
+  .sub { color: #9aa8b8; margin: 8px 0 26px; font-size: 13px; line-height: 1.7; }
+  .row { display: flex; gap: 36px; flex-wrap: wrap; align-items: flex-start; }
+  .phone { width: 350px; height: 758px; border-radius: 42px; padding: 10px;
+           background: linear-gradient(145deg, #2a3a4a, #1a2a3a);
+           box-shadow: 0 22px 55px rgba(100,160,255,.25), inset 0 1px 2px rgba(255,255,255,.08);
+           position: relative; overflow: hidden; flex: none; }
+  .screen { position: absolute; inset: 10px; border-radius: 34px; overflow: hidden;
+            background-size: cover; background-position: center; cursor: pointer; }
+  .screen.snowfall::after { content: ''; position: absolute; inset: 0;
+    background-image:
+      radial-gradient(2px 2px at 10% 20%, rgba(255,255,255,.7) 50%, transparent),
+      radial-gradient(1.5px 1.5px at 30% 45%, rgba(255,255,255,.5) 50%, transparent),
+      radial-gradient(2px 2px at 55% 15%, rgba(255,255,255,.6) 50%, transparent),
+      radial-gradient(1.5px 1.5px at 75% 35%, rgba(255,255,255,.5) 50%, transparent),
+      radial-gradient(2px 2px at 90% 60%, rgba(255,255,255,.4) 50%, transparent);
+    animation: snowdrift 8s linear infinite; pointer-events: none; }
+  @keyframes snowdrift {
+    0% { background-position: 0 0, 0 0, 0 0, 0 0, 0 0; }
+    100% { background-position: 5px 200px, -8px 180px, 3px 220px, -5px 190px, 8px 200px; }
+  }
+  .cap { margin-top: 12px; font-size: 14px; color: #c0cdd8; text-align: center;
+         line-height: 1.7; }
+  .cap b { display: block; color: #e0eaf4; font-size: 15px; margin-bottom: 2px; }
+  .tag { position: absolute; top: 14px; left: 50%; transform: translateX(-50%);
+         background: rgba(0,20,40,.5); color: #a0c8ff; font-size: 11px;
+         padding: 4px 12px; border-radius: 999px; white-space: nowrap; z-index: 20; }
+  .clock { position: absolute; bottom: 140px; left: 26px; color: #fff;
+           text-shadow: 0 2px 10px rgba(0,0,0,.4); z-index: 5; }
+  .clock .t { font-size: 54px; font-weight: 300; }
+  .clock .d { font-size: 15px; opacity: .92; margin-top: 4px; }
+  /* 滑雪熊猫（视频） */
+  .screen video { width: 100%; height: 100%; object-fit: cover; }
+  /* 交互切换按钮 */
+  .mode-btn { position: absolute; bottom: 60px; left: 50%; transform: translateX(-50%);
+              background: rgba(255,120,160,.85); color: #fff; font-size: 14px;
+              font-weight: 600; border: none; border-radius: 999px;
+              padding: 10px 28px; cursor: pointer; z-index: 20;
+              box-shadow: 0 4px 14px rgba(255,120,160,.35);
+              transition: all .25s ease; }
+  .mode-btn:active { transform: translateX(-50%) scale(.95); }
+  .mode-btn.single { background: linear-gradient(135deg, #ff8a9b, #ff6b8a); }
+  .mode-btn.double { background: linear-gradient(135deg, #64b5f6, #42a5f5); }
+  .panda-board { position: absolute; bottom: 120px; left: 50%;
+                 transform: translateX(-50%); width: 160px; z-index: 10;
+                 transition: all .35s cubic-bezier(.34,1.56,.64,1); }
+  .panda-board.tilt-left { transform: translateX(-50%) rotate(-8deg); }
+  .panda-board.tilt-right { transform: translateX(-50%) rotate(6deg); }
+  /* 雪花交互 */
+  .snowflake { position: absolute; z-index: 15; pointer-events: none;
+               font-size: 14px; color: rgba(255,255,255,.85);
+               animation: snowfall-anim 2.5s ease-in forwards; }
+  @keyframes snowfall-anim {
+    0% { transform: translateY(0) rotate(0deg) scale(.5); opacity: 1; }
+    100% { transform: translateY(700px) rotate(180deg) scale(1.2); opacity: 0; }
+  }
+  /* IP 审核面板 */
+  .panel { margin-top: 34px; background: rgba(255,255,255,.04);
+           border: 1px solid rgba(255,255,255,.08);
+           border-radius: 20px; padding: 24px; }
+  .panel h2 { font-size: 16px; font-weight: 600; margin-bottom: 14px; }
+  .panel p { color: #9aa8b8; font-size: 13px; line-height: 1.9; }
+  .pass { color: #7ee2a8; font-weight: 600; }
+  .warn { color: #ffb4b4; font-weight: 600; }
+</style>
+</head>
+<body>
+  <h1>毛绒熊猫滑雪 · 交互主题演示</h1>
+  <div class="sub">全部素材由本地 AI 原创生成（针毡毛绒质感 + 雪山滑雪场景），已通过 VLM 版权自动审核。<br>左：锁屏壁纸 · 中：滑雪动态壁纸（18s 循环）· 右：交互模式（点击切换单板/双板）</div>
+
+  <div class="row">
+    <!-- 锁屏 -->
+    <div>
+      <div class="phone">
+        <div class="screen snowfall" style="background-image:url('assets_ski/panda_wall_mobile.png')">
+          <div class="tag">锁屏</div>
+          <div class="clock"><div class="t">12:30</div><div class="d">12月1日 星期二</div></div>
+        </div>
+      </div>
+      <div class="cap"><b>锁屏壁纸</b>毛绒熊猫滑雪 · 安全区构图</div>
+    </div>
+
+    <!-- 动态壁纸视频 -->
+    <div>
+      <div class="phone">
+        <div class="screen">
+          <video src="assets_ski/panda_ski_live.mp4" autoplay loop muted playsinline></video>
+          <div class="tag">动态壁纸 · 18s 循环</div>
+        </div>
+      </div>
+      <div class="cap"><b>滑雪动态</b>熊猫在雪坡上缓缓滑行，围巾飘扬</div>
+    </div>
+
+    <!-- 交互切换 -->
+    <div>
+      <div class="phone">
+        <div class="screen" id="skiScreen" style="background-image:url('assets_ski/panda_wall_mobile.png')">
+          <div class="tag">点击底部按钮切换</div>
+          <img class="panda-board" id="skiImg" src="assets_ski/panda_snowboard.png" style="bottom:120px">
+          <button class="mode-btn" id="modeBtn" onclick="switchMode()">🔄 切换单板/双板</button>
+        </div>
+      </div>
+      <div class="cap"><b>交互模式</b>点击按钮切换熊猫的滑雪装备<br>当前: <span id="modeLabel" style="color:#ff8a9b;font-weight:700">🏂 单板</span></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>🛡️ IP 防侵权审核</h2>
+    <p>全部素材（壁纸 ×2 + 元素 ×3 + 动态视频 ×1）已通过本地 Qwen3-VL 自动版权审核。</p>
+    <p><span class="pass">审核结果：0 项风险</span> —— 熊猫为公有领域动物形象，
+    滑雪装备为通用运动道具，无任何知名 IP 角色、品牌 logo 或商标。</p>
+    <p>生成负向词已内置排除项（知名 IP 角色/品牌 logo/商标），从源头杜绝侵权风险。
+    ip_check.py 已纳入标准流程，每次生产自动过审。</p>
+  </div>
+
+<script>
+  // 单板/双板切换
+  let isSnowboard = true;
+  function switchMode() {
+    isSnowboard = !isSnowboard;
+    const img = document.getElementById('skiImg');
+    const btn = document.getElementById('modeBtn');
+    const label = document.getElementById('modeLabel');
+    if (isSnowboard) {
+      img.src = 'assets_ski/panda_snowboard.png';
+      btn.textContent = '🔄 切换单板/双板';
+      btn.className = 'mode-btn single';
+      label.textContent = '🏂 单板';
+      label.style.color = '#ff8a9b';
+    } else {
+      img.src = 'assets_ski/panda_skis.png';
+      btn.textContent = '🔄 切换中';
+      btn.className = 'mode-btn double';
+      label.textContent = '🎿 双板';
+      label.style.color = '#64b5f6';
+    }
+    // 弹跳动画
+    img.style.transform = 'translateX(-50%) scale(1.15)';
+    setTimeout(() => { img.style.transform = 'translateX(-50%)'; }, 250);
+  }
+</script>
+</body>
+</html>

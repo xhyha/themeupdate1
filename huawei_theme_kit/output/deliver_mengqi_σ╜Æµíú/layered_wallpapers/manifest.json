@@ -1,0 +1,110 @@
+[
+  {
+    "theme": "arena_gold",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_gold_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_gold_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_gold_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 561018
+  },
+  {
+    "theme": "arena_gold",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_gold_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_gold_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_gold_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 561369
+  },
+  {
+    "theme": "arena_hex",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_hex_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_hex_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_hex_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 811322
+  },
+  {
+    "theme": "arena_hex",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_hex_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_hex_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_hex_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 809130
+  },
+  {
+    "theme": "arena_rest",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_rest_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_rest_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_rest_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 647325
+  },
+  {
+    "theme": "arena_rest",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_rest_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_rest_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_rest_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 640239
+  },
+  {
+    "theme": "arena_market",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_market_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_market_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_market_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 1018212
+  },
+  {
+    "theme": "arena_market",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_market_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_market_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_market_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 1027396
+  },
+  {
+    "theme": "arena_snow",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_snow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_snow_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_snow_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 723697
+  },
+  {
+    "theme": "arena_snow",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_snow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_snow_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_snow_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 729895
+  },
+  {
+    "theme": "arena_night",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_night_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_night_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_night_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 647548
+  },
+  {
+    "theme": "arena_night",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_night_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_night_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/arena_night_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 647995
+  }
+]

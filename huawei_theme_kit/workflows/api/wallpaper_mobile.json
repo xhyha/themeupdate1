@@ -1,0 +1,127 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "QwenImage21Cache",
+    "inputs": {
+      "device": "auto",
+      "dtype": "default",
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "prompt": "可爱狗狗毛绒主题手机壁纸，满版全出血构图，画面完全铺满整个画布直到四边，没有边框，没有画框。\n主题：月夜守汪。一只毛绒小狗坐在窗台仰望圆月，夜空星光点点。\n构图：竖屏构图，主体猫咪位于画面下三分之一，上方大面积留白。色彩：深蓝紫、月白、暖黄灯火。治愈系毛绒植绒玩偶质感，Q 版狗狗圆滚滚，柔和奶油色调与柔和光影，电影级质感，超精细，8K。\n无文字，无字母，无水印，无边框，无画框，无四角圆角，无边缘留白。",
+      "negative_prompt": "低分辨率，低画质，模糊，噪点，过曝，色彩浑浊，构图混乱，文字，字母，数字，水印，签名，多余装饰，变形，AI 感，塑料感，脏边，裁切",
+      "resolution": 1024,
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 1088,
+      "height": 2336,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 0,
+      "steps": 25,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "4",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "5",
+        1
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "wallpapers/mobile_1080x2340_native",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "10": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "upscale_method": "lanczos",
+      "width": 1080,
+      "height": 2340,
+      "crop": "disabled",
+      "image": [
+        "8",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "wallpapers/mobile_1080x2340",
+      "images": [
+        "10",
+        0
+      ]
+    }
+  }
+}

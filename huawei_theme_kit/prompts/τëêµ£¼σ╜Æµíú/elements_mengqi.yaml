@@ -1,0 +1,46 @@
+# 3D 装饰元素提示词包（萌棋幻想 · 萌系自走棋对战风格）
+#
+# 生成方式：复用 icon_master.json 工作流（居中主体 + 纯色背景），
+# scripts/batch_elements.py 逐个生成母版，
+# scripts/postprocess_elements.py 抠掉背景输出透明 PNG（绿幕管线）。
+
+style: |
+  3D 渲染可爱萌系对战棋风格装饰元素，{subject}。
+  {detail}
+  软糖质感 3D 渲染，圆润饱满，Q 版三头身比例，柔光打光带轻微透光，
+  游戏道具的精致感与可爱感并存，
+  悬浮在画面正中，占画面约 60%，纯绿色背景（#00FF00 平涂），
+  无地面，无投影，无其他物体，单个主体，居中构图，无文字，无水印，不含任何知名游戏IP角色。
+
+negative: >
+  低分辨率，模糊，噪点，多个主体，复杂背景，投影，地面，阴影投射，文字，水印，
+  裁切，变形，恐怖，脏边，写实血腥
+
+elements:
+  - id: coin_pile
+    subject: 3D 金币堆
+    detail: 一小堆闪闪发光的金币堆叠，最顶上一枚立着带爪印浮雕，金币边缘圆润
+  - id: treasure_chest
+    subject: 3D 宝箱
+    detail: 奶咖色小宝箱半开盖，箱内金光外泄，宝箱包边是金色铆钉，锁扣是一颗蓝宝石
+  - id: chubby_dragon
+    subject: 3D Q 版圆墩小胖龙坐姿
+    detail: 圆滚滚的奶白色小胖龙端坐，小翅膀小短手，闭眼微笑吐着小舌头，尾巴绕到身前抱着一颗能量水晶
+  - id: mana_crystal
+    subject: 3D 能量水晶
+    detail: 一颗悬浮的蓝色能量水晶，多切面晶莹剔透，内部有星光流转，底部散发蓝色粒子
+  - id: star_three
+    subject: 3D 三星评级星星组
+    detail: 三颗金色五角星呈弧形排列悬浮，中间最高，每颗星星都有柔软圆润的边角和发光边缘
+  - id: hex_tile
+    subject: 3D 发光六边形棋盘格
+    detail: 一块悬浮的金色六边形棋盘格，边缘发光，表面有细密纹路，微微倾斜，底部散发蓝色粒子光
+
+# 前景合成时元素与壁纸主题的搭配
+pairing:
+  arena_gold:  [coin_pile, chubby_dragon, star_three]
+  arena_hex:   [mana_crystal, chubby_dragon, hex_tile]
+  arena_rest:  [chubby_dragon, coin_pile, treasure_chest]
+  arena_market: [treasure_chest, coin_pile, mana_crystal]
+  arena_snow:  [mana_crystal, chubby_dragon, star_three]
+  arena_night: [mana_crystal, star_three, chubby_dragon]

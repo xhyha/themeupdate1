@@ -1,0 +1,12 @@
+[
+  {
+    "source": "/root/ComfyUI/output/video/live_wallpaper_5b_raw_00001_.mp4",
+    "deliver": "output/deliver/live_wallpaper/live_wallpaper_5b_raw_00001_1080x2340.mp4",
+    "crf": 22,
+    "width": 1080,
+    "height": 2340,
+    "fps": 30.0,
+    "duration": 18.0,
+    "bytes": 9287502
+  }
+]

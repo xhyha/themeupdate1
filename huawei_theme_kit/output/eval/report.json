@@ -1,0 +1,1978 @@
+{
+  "summary": {
+    "图标": 92.1,
+    "壁纸": 95.7,
+    "卡片": 88.9,
+    "动态壁纸": 100.0
+  },
+  "items": [
+    {
+      "group": "图标",
+      "name": "alipay_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=473 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "alipay_00001_.png",
+      "metric": "曝光",
+      "score": 40,
+      "status": "fail",
+      "detail": "亮度=176 过曝=8.2% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "alipay_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=62"
+    },
+    {
+      "group": "图标",
+      "name": "alipay_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "amap_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=625 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "amap_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=213 过曝=7.3% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "amap_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=54"
+    },
+    {
+      "group": "图标",
+      "name": "amap_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "baidu_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=508 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "baidu_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=192 过曝=4.6% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "baidu_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=59"
+    },
+    {
+      "group": "图标",
+      "name": "baidu_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "bilibili_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=321 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "bilibili_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=217 过曝=3.2% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "bilibili_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=44"
+    },
+    {
+      "group": "图标",
+      "name": "bilibili_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "ctrip_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=297 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "ctrip_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=209 过曝=3.5% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "ctrip_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=58"
+    },
+    {
+      "group": "图标",
+      "name": "ctrip_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "dianping_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=640 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "dianping_00001_.png",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=182 过曝=0.9% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "dianping_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=71"
+    },
+    {
+      "group": "图标",
+      "name": "dianping_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "didi_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=264 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "didi_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=206 过曝=6.3% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "didi_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=39"
+    },
+    {
+      "group": "图标",
+      "name": "didi_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "dingtalk_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=268 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "dingtalk_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=213 过曝=4.3% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "dingtalk_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=43"
+    },
+    {
+      "group": "图标",
+      "name": "dingtalk_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "douyin_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=609 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "douyin_00001_.png",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=185 过曝=1.4% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "douyin_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=42"
+    },
+    {
+      "group": "图标",
+      "name": "douyin_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "honorofkings_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=719 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "honorofkings_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=186 过曝=3.4% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "honorofkings_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=74"
+    },
+    {
+      "group": "图标",
+      "name": "honorofkings_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "iqiyi_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=412 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "iqiyi_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=196 过曝=4.9% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "iqiyi_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=83"
+    },
+    {
+      "group": "图标",
+      "name": "iqiyi_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "jd_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=296 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "jd_00001_.png",
+      "metric": "曝光",
+      "score": 40,
+      "status": "fail",
+      "detail": "亮度=213 过曝=16.6% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "jd_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=68"
+    },
+    {
+      "group": "图标",
+      "name": "jd_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "kuaishou_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=552 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "kuaishou_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=182 过曝=6.6% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "kuaishou_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=69"
+    },
+    {
+      "group": "图标",
+      "name": "kuaishou_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "meituan_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=280 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "meituan_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=213 过曝=2.9% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "meituan_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=55"
+    },
+    {
+      "group": "图标",
+      "name": "meituan_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "neteasemusic_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=776 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "neteasemusic_00001_.png",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=148 过曝=2.0% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "neteasemusic_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=44"
+    },
+    {
+      "group": "图标",
+      "name": "neteasemusic_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "pinduoduo_00001_.png",
+      "metric": "清晰度",
+      "score": 60,
+      "status": "warn",
+      "detail": "sharp=143 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "pinduoduo_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=207 过曝=7.1% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "pinduoduo_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=71"
+    },
+    {
+      "group": "图标",
+      "name": "pinduoduo_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "qq_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=328 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "qq_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=194 过曝=2.8% 过暗=0.1%"
+    },
+    {
+      "group": "图标",
+      "name": "qq_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=60"
+    },
+    {
+      "group": "图标",
+      "name": "qq_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "qqmusic_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=286 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "qqmusic_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=209 过曝=4.6% 过暗=0.1%"
+    },
+    {
+      "group": "图标",
+      "name": "qqmusic_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=42"
+    },
+    {
+      "group": "图标",
+      "name": "qqmusic_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "rail12306_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=722 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "rail12306_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=190 过曝=4.1% 过暗=0.3%"
+    },
+    {
+      "group": "图标",
+      "name": "rail12306_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=43"
+    },
+    {
+      "group": "图标",
+      "name": "rail12306_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "taobao_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=298 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "taobao_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=210 过曝=2.6% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "taobao_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=52"
+    },
+    {
+      "group": "图标",
+      "name": "taobao_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "tencentmeeting_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=255 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "tencentmeeting_00001_.png",
+      "metric": "曝光",
+      "score": 40,
+      "status": "fail",
+      "detail": "亮度=205 过曝=23.4% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "tencentmeeting_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=66"
+    },
+    {
+      "group": "图标",
+      "name": "tencentmeeting_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "tencentvideo_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=398 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "tencentvideo_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=205 过曝=3.5% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "tencentvideo_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=69"
+    },
+    {
+      "group": "图标",
+      "name": "tencentvideo_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "toutiao_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=344 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "toutiao_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=207 过曝=3.3% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "toutiao_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=51"
+    },
+    {
+      "group": "图标",
+      "name": "toutiao_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "wechat_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=290 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "wechat_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=210 过曝=3.3% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "wechat_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=46"
+    },
+    {
+      "group": "图标",
+      "name": "wechat_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "weibo_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=382 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "weibo_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=203 过曝=3.8% 过暗=0.2%"
+    },
+    {
+      "group": "图标",
+      "name": "weibo_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=59"
+    },
+    {
+      "group": "图标",
+      "name": "weibo_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "wps_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=889 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "wps_00001_.png",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=176 过曝=1.9% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "wps_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=70"
+    },
+    {
+      "group": "图标",
+      "name": "wps_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "xiaohongshu_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=336 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "xiaohongshu_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=202 过曝=2.9% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "xiaohongshu_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=58"
+    },
+    {
+      "group": "图标",
+      "name": "xiaohongshu_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "youku_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=222 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "youku_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=197 过曝=2.3% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "youku_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=57"
+    },
+    {
+      "group": "图标",
+      "name": "youku_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "yuanmeng_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=482 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "yuanmeng_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=201 过曝=6.1% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "yuanmeng_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=49"
+    },
+    {
+      "group": "图标",
+      "name": "yuanmeng_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "zhihu_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=237 (组中位 340)"
+    },
+    {
+      "group": "图标",
+      "name": "zhihu_00001_.png",
+      "metric": "曝光",
+      "score": 70,
+      "status": "warn",
+      "detail": "亮度=208 过曝=3.6% 过暗=0.0%"
+    },
+    {
+      "group": "图标",
+      "name": "zhihu_00001_.png",
+      "metric": "色彩丰富度",
+      "score": 100,
+      "status": "pass",
+      "detail": "colorfulness=57"
+    },
+    {
+      "group": "图标",
+      "name": "zhihu_00001_.png",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "图标",
+      "name": "查重",
+      "metric": "近重复",
+      "score": 100,
+      "status": "pass",
+      "detail": "435 对比较，无近重复"
+    },
+    {
+      "group": "图标",
+      "name": "全组风格一致性",
+      "metric": "色彩直方图相关性",
+      "score": 45,
+      "status": "fail",
+      "detail": "均值 0.57，低相关对 214/435"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_gold_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=213"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_gold_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=197 过曝=1.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_gold_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_gold_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=181"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_gold_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=211 过曝=0.7%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_gold_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_hex_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=450"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_hex_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=109 过曝=0.5%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_hex_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_hex_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=366"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_hex_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=93 过曝=0.3%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_hex_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_market_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=747"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_market_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=99 过曝=0.2%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_market_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_market_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=788"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_market_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=105 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_market_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_night_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=416"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_night_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=71 过曝=0.9%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_night_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_night_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=369"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_night_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=67 过曝=0.5%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_night_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_rest_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=184"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_rest_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=144 过曝=0.2%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_rest_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_rest_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=225"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_rest_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=167 过曝=0.2%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_rest_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_snow_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=171"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_snow_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=173 过曝=0.5%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_snow_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_snow_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=181"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_snow_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=174 过曝=0.6%"
+    },
+    {
+      "group": "壁纸",
+      "name": "arena_snow_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_choco_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=224"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_choco_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=156 过曝=1.6%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_choco_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_choco_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=256"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_choco_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=160 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_choco_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_donut_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=66"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_donut_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=180 过曝=0.0%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_donut_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_donut_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=83"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_donut_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=194 过曝=0.0%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_donut_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_forest_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=167"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_forest_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=170 过曝=0.6%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_forest_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_forest_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=251"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_forest_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 45,
+      "status": "fail",
+      "detail": "亮度=195 过曝=40.0%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_forest_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_icecream_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=136"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_icecream_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=199 过曝=0.5%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_icecream_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_icecream_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=182"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_icecream_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=205 过曝=0.0%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_icecream_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=83"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=202 过曝=2.9%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=87"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=199 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_mobile_1080x2340_00002_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=61"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_mobile_1080x2340_00002_.jpg",
+      "metric": "曝光",
+      "score": 45,
+      "status": "fail",
+      "detail": "亮度=228 过曝=54.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_macaron_mobile_1080x2340_00002_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_night_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=139"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_night_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=106 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_night_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_night_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=214"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_night_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=91 过曝=0.0%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_night_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_sky_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 40,
+      "status": "fail",
+      "detail": "sharp=14"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_sky_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=213 过曝=1.5%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_sky_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_sky_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 40,
+      "status": "fail",
+      "detail": "sharp=18"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_sky_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=211 过曝=0.0%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_sky_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_town_desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=208"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_town_desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=192 过曝=0.5%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_town_desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_town_mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=260"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_town_mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=193 过曝=0.4%"
+    },
+    {
+      "group": "壁纸",
+      "name": "candy_town_mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "desktop_3120_00001_.jpg",
+      "metric": "清晰度",
+      "score": 40,
+      "status": "fail",
+      "detail": "sharp=19"
+    },
+    {
+      "group": "壁纸",
+      "name": "desktop_3120_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=212 过曝=0.6%"
+    },
+    {
+      "group": "壁纸",
+      "name": "desktop_3120_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "desktop_3120_00002_.jpg",
+      "metric": "清晰度",
+      "score": 40,
+      "status": "fail",
+      "detail": "sharp=19"
+    },
+    {
+      "group": "壁纸",
+      "name": "desktop_3120_00002_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=214 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "desktop_3120_00002_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00001_.jpg",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=255"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00001_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=187 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00001_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00002_.jpg",
+      "metric": "清晰度",
+      "score": 40,
+      "status": "fail",
+      "detail": "sharp=29"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00002_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=210 过曝=0.1%"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00002_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00003_.jpg",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=30"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00003_.jpg",
+      "metric": "曝光",
+      "score": 100,
+      "status": "pass",
+      "detail": "亮度=208 过曝=0.2%"
+    },
+    {
+      "group": "壁纸",
+      "name": "mobile_1080x2340_00003_.jpg",
+      "metric": "文字残留",
+      "score": 100,
+      "status": "pass",
+      "detail": "无"
+    },
+    {
+      "group": "卡片",
+      "name": "arena_tall_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=288"
+    },
+    {
+      "group": "卡片",
+      "name": "battle_tall_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=111"
+    },
+    {
+      "group": "卡片",
+      "name": "clock_bone_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=81"
+    },
+    {
+      "group": "卡片",
+      "name": "clock_house_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=97"
+    },
+    {
+      "group": "卡片",
+      "name": "clock_paw_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=44"
+    },
+    {
+      "group": "卡片",
+      "name": "clock_sleep_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=47"
+    },
+    {
+      "group": "卡片",
+      "name": "clock_tall_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=143"
+    },
+    {
+      "group": "卡片",
+      "name": "coin_gold_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=85"
+    },
+    {
+      "group": "卡片",
+      "name": "dragon_bronze_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=129"
+    },
+    {
+      "group": "卡片",
+      "name": "dragon_gold_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=79"
+    },
+    {
+      "group": "卡片",
+      "name": "dragon_silver_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=125"
+    },
+    {
+      "group": "卡片",
+      "name": "gallery_tall_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=106"
+    },
+    {
+      "group": "卡片",
+      "name": "item_potion_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=47"
+    },
+    {
+      "group": "卡片",
+      "name": "music_headset_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=93"
+    },
+    {
+      "group": "卡片",
+      "name": "rest_tall_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=178"
+    },
+    {
+      "group": "卡片",
+      "name": "trait_banner_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=64"
+    },
+    {
+      "group": "卡片",
+      "name": "weather_rain_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=41"
+    },
+    {
+      "group": "卡片",
+      "name": "weather_sun_00001_.png",
+      "metric": "清晰度",
+      "score": 70,
+      "status": "warn",
+      "detail": "sharp=51"
+    },
+    {
+      "group": "卡片",
+      "name": "weather_tall_00001_.png",
+      "metric": "清晰度",
+      "score": 100,
+      "status": "pass",
+      "detail": "sharp=143"
+    },
+    {
+      "group": "动态壁纸",
+      "name": "live_wallpaper_5b_raw_00001_1080x2340.mp4",
+      "metric": "清晰度(帧均值)",
+      "score": 100,
+      "status": "pass",
+      "detail": "均值 243"
+    },
+    {
+      "group": "动态壁纸",
+      "name": "live_wallpaper_5b_raw_00001_1080x2340.mp4",
+      "metric": "亮度波动(闪烁)",
+      "score": 100,
+      "status": "pass",
+      "detail": "帧间亮度波动 1.83"
+    },
+    {
+      "group": "动态壁纸",
+      "name": "live_wallpaper_5b_raw_00001_1080x2340.mp4",
+      "metric": "首尾漂移",
+      "score": 100,
+      "status": "pass",
+      "detail": "dHash 距离 17（回文循环应首尾接近）"
+    }
+  ]
+}

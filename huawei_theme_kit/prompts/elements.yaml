@@ -1,0 +1,54 @@
+# 3D 装饰元素提示词包（锤锤乐 · 打地鼠可爱风格）
+#
+# 已生成：mole_normal / mole_bonked / mole_happy（三态地鼠，绿幕管线）
+# 新增：hammer_plush / grass_hole / star_gold / coin_gold
+#
+# 生成方式：复用 icon_master.json 工作流（居中主体 + 纯色背景），
+# scripts/batch_elements.py 逐个生成母版，
+# scripts/postprocess_elements.py 抠掉背景输出透明 PNG（绿幕管线）。
+
+style: |
+  3D 渲染可爱打地鼠游戏风格装饰元素，{subject}。
+  {detail}
+  软糖质感 3D 渲染，圆润饱满，Q 版比例，柔光打光带轻微透光，
+  游戏道具的精致感与可爱感并存，
+  悬浮在画面正中，占画面约 60%，纯绿色背景（#00FF00 平涂），
+  无地面，无投影，无其他物体，单个主体，居中构图，无文字，无水印。
+
+negative: >
+  低分辨率，模糊，噪点，多个主体，复杂背景，投影，地面，阴影投射，文字，水印，
+  裁切，变形，恐怖，脏边，写实血腥
+
+elements:
+  - id: mole_normal
+    subject: 3D 可爱地鼠从洞口探头
+    detail: 圆滚滚深棕绒毛，粉鼻子闭眼微笑，两只小短爪扒在洞口边缘，奶油色肚皮
+  - id: mole_bonked
+    subject: 3D 被敲晕的可爱地鼠
+    detail: 眼睛是蚊香圈眩晕表情，头顶转着三颗小星星，舌头微吐，呆萌搞笑
+  - id: mole_happy
+    subject: 3D 开心庆祝的可爱地鼠
+    detail: 张嘴大笑举着两只小爪欢呼，头戴迷你金色小皇冠，肚皮奶油色
+  - id: hammer_plush
+    subject: 3D 毛绒木锤玩具
+    detail: 圆滚滚的木锤，锤头是奶油色植绒质感带缝线纹理，锤柄是深棕色圆润木棍，锤头侧面印一颗金色星星
+  - id: grass_hole
+    subject: 3D 草地洞口
+    detail: 一个圆滚滚的草地洞口，边缘是翠绿草地与深棕软土层切面，洞口内侧深棕色带几颗小石子，洞边插一朵小花
+  - id: star_gold
+    subject: 3D 金色星星
+    detail: 一颗圆角五角星，金黄色软糖质感带柔光，星星表面印着微笑表情，微微发光
+  - id: coin_gold
+    subject: 3D 金币
+    detail: 一枚厚实的金色金币，边缘圆润，正面印爪印浮雕，微微倾斜带闪光
+
+# 前景合成时元素与壁纸主题的搭配
+pairing:
+  meadow_day:  [mole_normal, hammer_plush, star_gold]
+  meadow_dusk: [mole_bonked, star_gold, grass_hole]
+  garden_flower: [mole_happy, grass_hole, hammer_plush]
+  farm_fruit:  [mole_normal, coin_gold, star_gold]
+  snow_field:  [mole_bonked, star_gold, grass_hole]
+  beach_sand:  [mole_happy, coin_gold, grass_hole]
+  night_glow:  [mole_normal, star_gold, hammer_plush]
+  candy_meadow: [mole_happy, hammer_plush, coin_gold]

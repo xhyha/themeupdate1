@@ -1,0 +1,62 @@
+[
+  {
+    "id": "coin_gold_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/coin_gold_00001_.png",
+    "size": [
+      563,
+      585
+    ],
+    "bg": [
+      22,
+      205,
+      27
+    ],
+    "coverage": 0.657,
+    "bytes": 431920
+  },
+  {
+    "id": "grass_hole_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/grass_hole_00001_.png",
+    "size": [
+      686,
+      591
+    ],
+    "bg": [
+      41,
+      199,
+      12
+    ],
+    "coverage": 0.335,
+    "bytes": 734999
+  },
+  {
+    "id": "hammer_plush_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/hammer_plush_00001_.png",
+    "size": [
+      563,
+      651
+    ],
+    "bg": [
+      27,
+      200,
+      7
+    ],
+    "coverage": 0.471,
+    "bytes": 486226
+  },
+  {
+    "id": "star_gold_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/star_gold_00001_.png",
+    "size": [
+      619,
+      618
+    ],
+    "bg": [
+      0,
+      206,
+      5
+    ],
+    "coverage": 0.543,
+    "bytes": 399179
+  }
+]

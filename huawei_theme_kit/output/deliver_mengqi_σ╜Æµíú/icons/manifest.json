@@ -1,0 +1,392 @@
+[
+  {
+    "id": "alipay_00001_",
+    "source": "/root/ComfyUI/output/icons/master/alipay_00001_.png",
+    "bg": [
+      253,
+      244,
+      230
+    ],
+    "layered": [
+      "alipay_00001__fg.png",
+      "alipay_00001__bg.png"
+    ]
+  },
+  {
+    "id": "amap_00001_",
+    "source": "/root/ComfyUI/output/icons/master/amap_00001_.png",
+    "bg": [
+      234,
+      254,
+      237
+    ],
+    "layered": [
+      "amap_00001__fg.png",
+      "amap_00001__bg.png"
+    ]
+  },
+  {
+    "id": "baidu_00001_",
+    "source": "/root/ComfyUI/output/icons/master/baidu_00001_.png",
+    "bg": [
+      220,
+      243,
+      254
+    ],
+    "layered": [
+      "baidu_00001__fg.png",
+      "baidu_00001__bg.png"
+    ]
+  },
+  {
+    "id": "bilibili_00001_",
+    "source": "/root/ComfyUI/output/icons/master/bilibili_00001_.png",
+    "bg": [
+      236,
+      249,
+      238
+    ],
+    "layered": [
+      "bilibili_00001__fg.png",
+      "bilibili_00001__bg.png"
+    ]
+  },
+  {
+    "id": "ctrip_00001_",
+    "source": "/root/ComfyUI/output/icons/master/ctrip_00001_.png",
+    "bg": [
+      204,
+      238,
+      255
+    ],
+    "layered": [
+      "ctrip_00001__fg.png",
+      "ctrip_00001__bg.png"
+    ]
+  },
+  {
+    "id": "dianping_00001_",
+    "source": "/root/ComfyUI/output/icons/master/dianping_00001_.png",
+    "bg": [
+      254,
+      241,
+      225
+    ],
+    "layered": [
+      "dianping_00001__fg.png",
+      "dianping_00001__bg.png"
+    ]
+  },
+  {
+    "id": "didi_00001_",
+    "source": "/root/ComfyUI/output/icons/master/didi_00001_.png",
+    "bg": [
+      215,
+      253,
+      238
+    ],
+    "layered": [
+      "didi_00001__fg.png",
+      "didi_00001__bg.png"
+    ]
+  },
+  {
+    "id": "dingtalk_00001_",
+    "source": "/root/ComfyUI/output/icons/master/dingtalk_00001_.png",
+    "bg": [
+      220,
+      252,
+      234
+    ],
+    "layered": [
+      "dingtalk_00001__fg.png",
+      "dingtalk_00001__bg.png"
+    ]
+  },
+  {
+    "id": "douyin_00001_",
+    "source": "/root/ComfyUI/output/icons/master/douyin_00001_.png",
+    "bg": [
+      228,
+      212,
+      254
+    ],
+    "layered": [
+      "douyin_00001__fg.png",
+      "douyin_00001__bg.png"
+    ]
+  },
+  {
+    "id": "honorofkings_00001_",
+    "source": "/root/ComfyUI/output/icons/master/honorofkings_00001_.png",
+    "bg": [
+      254,
+      245,
+      228
+    ],
+    "layered": [
+      "honorofkings_00001__fg.png",
+      "honorofkings_00001__bg.png"
+    ]
+  },
+  {
+    "id": "iqiyi_00001_",
+    "source": "/root/ComfyUI/output/icons/master/iqiyi_00001_.png",
+    "bg": [
+      254,
+      243,
+      230
+    ],
+    "layered": [
+      "iqiyi_00001__fg.png",
+      "iqiyi_00001__bg.png"
+    ]
+  },
+  {
+    "id": "jd_00001_",
+    "source": "/root/ComfyUI/output/icons/master/jd_00001_.png",
+    "bg": [
+      253,
+      246,
+      231
+    ],
+    "layered": [
+      "jd_00001__fg.png",
+      "jd_00001__bg.png"
+    ]
+  },
+  {
+    "id": "kuaishou_00001_",
+    "source": "/root/ComfyUI/output/icons/master/kuaishou_00001_.png",
+    "bg": [
+      254,
+      243,
+      229
+    ],
+    "layered": [
+      "kuaishou_00001__fg.png",
+      "kuaishou_00001__bg.png"
+    ]
+  },
+  {
+    "id": "meituan_00001_",
+    "source": "/root/ComfyUI/output/icons/master/meituan_00001_.png",
+    "bg": [
+      254,
+      239,
+      236
+    ],
+    "layered": [
+      "meituan_00001__fg.png",
+      "meituan_00001__bg.png"
+    ]
+  },
+  {
+    "id": "neteasemusic_00001_",
+    "source": "/root/ComfyUI/output/icons/master/neteasemusic_00001_.png",
+    "bg": [
+      212,
+      215,
+      254
+    ],
+    "layered": [
+      "neteasemusic_00001__fg.png",
+      "neteasemusic_00001__bg.png"
+    ]
+  },
+  {
+    "id": "pinduoduo_00001_",
+    "source": "/root/ComfyUI/output/icons/master/pinduoduo_00001_.png",
+    "bg": [
+      254,
+      239,
+      239
+    ],
+    "layered": [
+      "pinduoduo_00001__fg.png",
+      "pinduoduo_00001__bg.png"
+    ]
+  },
+  {
+    "id": "qq_00001_",
+    "source": "/root/ComfyUI/output/icons/master/qq_00001_.png",
+    "bg": [
+      254,
+      230,
+      233
+    ],
+    "layered": [
+      "qq_00001__fg.png",
+      "qq_00001__bg.png"
+    ]
+  },
+  {
+    "id": "qqmusic_00001_",
+    "source": "/root/ComfyUI/output/icons/master/qqmusic_00001_.png",
+    "bg": [
+      224,
+      253,
+      233
+    ],
+    "layered": [
+      "qqmusic_00001__fg.png",
+      "qqmusic_00001__bg.png"
+    ]
+  },
+  {
+    "id": "rail12306_00001_",
+    "source": "/root/ComfyUI/output/icons/master/rail12306_00001_.png",
+    "bg": [
+      246,
+      243,
+      249
+    ],
+    "layered": [
+      "rail12306_00001__fg.png",
+      "rail12306_00001__bg.png"
+    ]
+  },
+  {
+    "id": "taobao_00001_",
+    "source": "/root/ComfyUI/output/icons/master/taobao_00001_.png",
+    "bg": [
+      253,
+      237,
+      235
+    ],
+    "layered": [
+      "taobao_00001__fg.png",
+      "taobao_00001__bg.png"
+    ]
+  },
+  {
+    "id": "tencentmeeting_00001_",
+    "source": "/root/ComfyUI/output/icons/master/tencentmeeting_00001_.png",
+    "bg": [
+      253,
+      247,
+      232
+    ],
+    "layered": [
+      "tencentmeeting_00001__fg.png",
+      "tencentmeeting_00001__bg.png"
+    ]
+  },
+  {
+    "id": "tencentvideo_00001_",
+    "source": "/root/ComfyUI/output/icons/master/tencentvideo_00001_.png",
+    "bg": [
+      254,
+      239,
+      237
+    ],
+    "layered": [
+      "tencentvideo_00001__fg.png",
+      "tencentvideo_00001__bg.png"
+    ]
+  },
+  {
+    "id": "toutiao_00001_",
+    "source": "/root/ComfyUI/output/icons/master/toutiao_00001_.png",
+    "bg": [
+      253,
+      236,
+      237
+    ],
+    "layered": [
+      "toutiao_00001__fg.png",
+      "toutiao_00001__bg.png"
+    ]
+  },
+  {
+    "id": "wechat_00001_",
+    "source": "/root/ComfyUI/output/icons/master/wechat_00001_.png",
+    "bg": [
+      231,
+      253,
+      237
+    ],
+    "layered": [
+      "wechat_00001__fg.png",
+      "wechat_00001__bg.png"
+    ]
+  },
+  {
+    "id": "weibo_00001_",
+    "source": "/root/ComfyUI/output/icons/master/weibo_00001_.png",
+    "bg": [
+      255,
+      226,
+      230
+    ],
+    "layered": [
+      "weibo_00001__fg.png",
+      "weibo_00001__bg.png"
+    ]
+  },
+  {
+    "id": "wps_00001_",
+    "source": "/root/ComfyUI/output/icons/master/wps_00001_.png",
+    "bg": [
+      254,
+      232,
+      200
+    ],
+    "layered": [
+      "wps_00001__fg.png",
+      "wps_00001__bg.png"
+    ]
+  },
+  {
+    "id": "xiaohongshu_00001_",
+    "source": "/root/ComfyUI/output/icons/master/xiaohongshu_00001_.png",
+    "bg": [
+      254,
+      232,
+      234
+    ],
+    "layered": [
+      "xiaohongshu_00001__fg.png",
+      "xiaohongshu_00001__bg.png"
+    ]
+  },
+  {
+    "id": "youku_00001_",
+    "source": "/root/ComfyUI/output/icons/master/youku_00001_.png",
+    "bg": [
+      254,
+      244,
+      227
+    ],
+    "layered": [
+      "youku_00001__fg.png",
+      "youku_00001__bg.png"
+    ]
+  },
+  {
+    "id": "yuanmeng_00001_",
+    "source": "/root/ComfyUI/output/icons/master/yuanmeng_00001_.png",
+    "bg": [
+      247,
+      242,
+      255
+    ],
+    "layered": [
+      "yuanmeng_00001__fg.png",
+      "yuanmeng_00001__bg.png"
+    ]
+  },
+  {
+    "id": "zhihu_00001_",
+    "source": "/root/ComfyUI/output/icons/master/zhihu_00001_.png",
+    "bg": [
+      253,
+      242,
+      209
+    ],
+    "layered": [
+      "zhihu_00001__fg.png",
+      "zhihu_00001__bg.png"
+    ]
+  }
+]

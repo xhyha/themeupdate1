@@ -1,0 +1,145 @@
+# 30 个第三方应用图标概念（糖果甜品风格 · HarmonyOS 5/6 规范：256×256 PNG）
+#
+# 说明：应用名称与图形仅供个人主题设计练习；商标归各自权利人所有，
+# 请勿将含他人商标的成品用于商业分发。
+
+style: |
+  可爱糖果甜品风格应用图标，{app}。{motif}。
+  统一设计语言：圆角方形 squircle 底座，{palette}，糖霜质感与奶油裱花细节，
+  甜品拟物设计，糖果珠珠与彩虹糖点缀，软糯弹润的光泽，柔光打光，
+  甜甜的治愈感，居中构图，超精细细节。
+  纯色柔和背景，图标居中，无文字，无字母，无数字，无 logo，无水印，无外发光。
+
+negative: >
+  低分辨率，低画质，模糊，噪点，过曝，色彩浑浊，构图混乱，文字，字母，数字，水印，
+  签名，多余装饰，变形，脏边，裁切，多个主体，透视错误，阴影过重
+
+palettes:
+  strawberry: 草莓粉与奶油白，彩色糖珠点缀
+  mint:       薄荷绿与奶白，巧克力豆点缀
+  vanilla:    香草黄与奶白，焦糖淋面点缀
+  blueberry:  蓝莓紫与奶白，银珠糖点缀
+  caramel:    焦糖棕与奶油白，彩虹糖点缀
+  sky:        天空蓝与奶白，云朵糖霜高光
+
+icons:
+  - id: wechat
+    app: 微信
+    palette: mint
+    motif: 两块糖霜饼干对话气泡上下叠合，边缘奶油裱花，撒彩色糖珠
+  - id: qq
+    app: QQ
+    palette: strawberry
+    motif: 蓝莓马卡龙做的圆胖小企鹅，夹心奶白，戴奶油蝴蝶结
+  - id: alipay
+    app: 支付宝
+    palette: caramel
+    motif: 一枚巧克力金币，钱孔撒糖珠，旁边绕一圈彩虹糖
+  - id: taobao
+    app: 淘宝
+    palette: strawberry
+    motif: 姜饼购物袋，袋口探出一支螺旋棒棒糖，袋身糖霜印花
+  - id: jd
+    app: 京东
+    palette: vanilla
+    motif: 骨头形黄油饼干，奶油裱花包边，点缀草莓糖珠
+  - id: douyin
+    app: 抖音
+    palette: blueberry
+    motif: 一枚音符棒棒糖，螺旋糖果纹路，音符尾巴撒银珠糖
+  - id: kuaishou
+    app: 快手
+    palette: caramel
+    motif: 华夫饼机身的小摄像机，镜头是巧克力豆，机顶草莓糖开关
+  - id: xiaohongshu
+    app: 小红书
+    palette: strawberry
+    motif: 一本草莓糖霜封面的小册子，封面是奶油裱花爱心与彩色糖珠，旁边趴着一只吐舌小狗饼干
+  - id: bilibili
+    app: 哔哩哔哩
+    palette: mint
+    motif: 纸杯蛋糕做的小电视，奶油奶油霜屏幕里放着糖果，天线是两根拐杖糖
+  - id: weibo
+    app: 微博
+    palette: strawberry
+    motif: 一只棒棒糖大眼睛，螺旋瞳孔，眼尾是奶油丝带信号波
+  - id: baidu
+    app: 百度
+    palette: sky
+    motif: 一枚熊掌形巧克力曲奇，趾垫是奶白巧克力豆，糖霜描边
+  - id: amap
+    app: 高德地图
+    palette: mint
+    motif: 一枚薄荷糖罗盘，指针是拐杖糖，盘面刻彩虹糖方位点
+  - id: meituan
+    app: 美团
+    palette: strawberry
+    motif: 马卡龙塔外卖盒，盒盖撒糖珠，热气化作奶油卷
+  - id: dianping
+    app: 大众点评
+    palette: caramel
+    motif: 八芒星星星糖，每根星芒都是不同口味的糖果，中心奶油圆片
+  - id: ctrip
+    app: 携程
+    palette: sky
+    motif: 华夫饼纸飞机，机翼撒糖珠，尾迹是一串迷你糖果
+  - id: rail12306
+    app: 铁路 12306
+    palette: blueberry
+    motif: 甜甜圈小火车头，车窗是奶白糖霜，轨道是彩虹糖串
+  - id: dingtalk
+    app: 钉钉
+    palette: mint
+    motif: 奶油裱花羽翼，羽毛是薄荷叶形软糖，翼根一颗糖珠
+  - id: tencentmeeting
+    app: 腾讯会议
+    palette: vanilla
+    motif: 圆饼干摄像头，镜头是巧克力圆片，机顶插两面糖果小旗
+  - id: wps
+    app: WPS
+    palette: caramel
+    motif: 焦糖色卷轴糖纸，纸边奶油裱花，旁边一支巧克力羽毛笔
+  - id: neteasemusic
+    app: 网易云音乐
+    palette: blueberry
+    motif: 蓝莓巧克力黑胶唱片，唱片上撒糖珠，中心是奶白糖标
+  - id: qqmusic
+    app: QQ 音乐
+    palette: mint
+    motif: 薄荷糖玉璧包着音符，璧面奶油纹路，音符尾部挂铃铛糖
+  - id: iqiyi
+    app: 爱奇艺
+    palette: caramel
+    motif: 方形水果挞做的小屏幕，挞面水果摆成播放键，挞边奶油花
+  - id: tencentvideo
+    app: 腾讯视频
+    palette: strawberry
+    motif: 糖果色播放三角，三角内部是奶油漩涡，外圈彩虹糖串
+  - id: youku
+    app: 优酷
+    palette: caramel
+    motif: 甜甜圈圆环，缺口处咬了一口，糖霜淋漓，撒彩虹糖
+  - id: zhihu
+    app: 知乎
+    palette: vanilla
+    motif: 灯泡造型的棒棒糖，灯丝是奶油纹路，底座是饼干
+  - id: toutiao
+    app: 今日头条
+    palette: strawberry
+    motif: 一卷糖果色报纸糖纸，头版印奶油猫爪印，纸角卷起露出夹心
+  - id: pinduoduo
+    app: 拼多多
+    palette: strawberry
+    motif: 三块拼图软糖拼成花，软糖半透明果冻感，花心一颗糖珠
+  - id: didi
+    app: 滴滴出行
+    palette: mint
+    motif: 薄荷糖方向盘，一只奶油手套搭在盘上，中心巧克力圆片
+  - id: honorofkings
+    app: 王者荣耀
+    palette: caramel
+    motif: 姜饼盾牌与棒棒糖长剑交叉，盾面糖霜画王冠，剑柄缠彩虹糖
+  - id: yuanmeng
+    app: 元梦之星
+    palette: blueberry
+    motif: 一颗大星星软糖躺在棉花糖云上，星星抱着月亮饼干

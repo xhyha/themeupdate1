@@ -1,0 +1,302 @@
+{
+  "wechat": {
+    "app": "微信",
+    "seed": 1795621037520,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/wechat_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "qq": {
+    "app": "QQ",
+    "seed": 1795621043558,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/qq_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "alipay": {
+    "app": "支付宝",
+    "seed": 1795621049573,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/alipay_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "taobao": {
+    "app": "淘宝",
+    "seed": 1795621055588,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/taobao_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "jd": {
+    "app": "京东",
+    "seed": 1795621061603,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/jd_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "douyin": {
+    "app": "抖音",
+    "seed": 1795621067619,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/douyin_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "kuaishou": {
+    "app": "快手",
+    "seed": 1795621073635,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/kuaishou_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "xiaohongshu": {
+    "app": "小红书",
+    "seed": 1795621079651,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/xiaohongshu_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "bilibili": {
+    "app": "哔哩哔哩",
+    "seed": 1795621085666,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/bilibili_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "weibo": {
+    "app": "微博",
+    "seed": 1795621091680,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/weibo_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "baidu": {
+    "app": "百度",
+    "seed": 1795621097695,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/baidu_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "amap": {
+    "app": "高德地图",
+    "seed": 1795621103709,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/amap_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "meituan": {
+    "app": "美团",
+    "seed": 1795621109723,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/meituan_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "dianping": {
+    "app": "大众点评",
+    "seed": 1795621115738,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/dianping_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "ctrip": {
+    "app": "携程",
+    "seed": 1795621121755,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/ctrip_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "rail12306": {
+    "app": "铁路 12306",
+    "seed": 1795621127769,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/rail12306_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "dingtalk": {
+    "app": "钉钉",
+    "seed": 1795621133783,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/dingtalk_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "tencentmeeting": {
+    "app": "腾讯会议",
+    "seed": 1795621139799,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/tencentmeeting_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "wps": {
+    "app": "WPS",
+    "seed": 1795621145813,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/wps_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "neteasemusic": {
+    "app": "网易云音乐",
+    "seed": 1795621151827,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/neteasemusic_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "qqmusic": {
+    "app": "QQ 音乐",
+    "seed": 1795621157841,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/qqmusic_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "iqiyi": {
+    "app": "爱奇艺",
+    "seed": 1795621163856,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/iqiyi_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "tencentvideo": {
+    "app": "腾讯视频",
+    "seed": 1795621169871,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/tencentvideo_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "youku": {
+    "app": "优酷",
+    "seed": 1795621175887,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/youku_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "zhihu": {
+    "app": "知乎",
+    "seed": 1795621181902,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/zhihu_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "toutiao": {
+    "app": "今日头条",
+    "seed": 1795621187918,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/toutiao_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "pinduoduo": {
+    "app": "拼多多",
+    "seed": 1795621193933,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/pinduoduo_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "didi": {
+    "app": "滴滴出行",
+    "seed": 1795621199949,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/didi_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "honorofkings": {
+    "app": "王者荣耀",
+    "seed": 1795621205965,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/honorofkings_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "yuanmeng": {
+    "app": "元梦之星",
+    "seed": 1795621211980,
+    "steps": 25,
+    "turbo": false,
+    "outputs": [
+      "/root/ComfyUI/output/icons/master/yuanmeng_00001_.png"
+    ],
+    "seconds": 6.0
+  }
+}

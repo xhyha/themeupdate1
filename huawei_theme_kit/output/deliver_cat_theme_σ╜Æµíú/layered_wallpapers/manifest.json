@@ -1,0 +1,146 @@
+[
+  {
+    "theme": "cat_cloud",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_cloud_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_cloud_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_cloud_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 377946
+  },
+  {
+    "theme": "cat_cloud",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_cloud_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_cloud_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_cloud_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 385307
+  },
+  {
+    "theme": "cat_moon",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_moon_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_moon_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_moon_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 484488
+  },
+  {
+    "theme": "cat_moon",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_moon_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_moon_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_moon_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 500485
+  },
+  {
+    "theme": "cat_sakura",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_sakura_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_sakura_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_sakura_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 702671
+  },
+  {
+    "theme": "cat_sakura",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_sakura_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_sakura_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_sakura_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 732111
+  },
+  {
+    "theme": "cat_fish",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_fish_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_fish_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_fish_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 520775
+  },
+  {
+    "theme": "cat_fish",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_fish_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_fish_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_fish_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 520838
+  },
+  {
+    "theme": "cat_space",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_space_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_space_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_space_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 617412
+  },
+  {
+    "theme": "cat_space",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_space_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_space_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_space_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 619575
+  },
+  {
+    "theme": "cat_milk",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_milk_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_milk_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_milk_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 426402
+  },
+  {
+    "theme": "cat_milk",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_milk_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_milk_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_milk_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 456307
+  },
+  {
+    "theme": "cat_window",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_window_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_window_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_window_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 457105
+  },
+  {
+    "theme": "cat_window",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_window_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_window_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_window_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 458506
+  },
+  {
+    "theme": "cat_rain",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_rain_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_rain_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_rain_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 654838
+  },
+  {
+    "theme": "cat_rain",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_rain_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_rain_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/cat_rain_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 644023
+  }
+]

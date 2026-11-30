@@ -1,0 +1,144 @@
+# 30 个第三方应用图标概念（萌棋幻想 · 萌系自走棋对战风格）
+#
+# IP 说明：本主题为「自走棋对战玩法」的原创萌系演绎，
+# 不包含任何游戏厂商的 IP 角色、logo、名称；仅供个人主题设计练习。
+
+style: |
+  可爱萌系自走棋对战风格应用图标，{app}。{motif}。
+  统一设计语言：Q 版三头身圆墩造型，脚下踩着迷你六边形棋盘格底座，
+  头顶悬浮对战棋子星级小星星，{palette}，软糖质感 3D 渲染，
+  大眼睛小短手，圆滚滚软萌，柔光打光，居中构图，超精细细节。
+  纯色柔和背景，图标居中，无文字，无字母，无数字，无水印，无外发光。
+
+negative: >
+  低分辨率，低画质，模糊，噪点，过曝，构图混乱，文字，字母，数字，水印，
+  签名，多余装饰，变形，恐怖，写实血腥，脏边，裁切，多个主体，透视错误
+
+palettes:
+  gold:   香槟金与奶白，蓝色宝石点缀
+  arcane: 奥术蓝与奶白，水晶紫点缀
+  jade:   翡翠绿与奶白，金币点缀
+  arcane_purple: 奥术紫与奶白，星光粉点缀
+  ember:  热血红与奶白，金色纹章点缀
+
+icons:
+  - id: wechat
+    app: 微信
+    palette: jade
+    motif: 圆墩信使小鸽棋子叼着对话卷轴，头顶悬浮两颗小星星
+  - id: qq
+    app: QQ
+    palette: arcane
+    motif: 圆胖小企鹅战士举着迷你盾牌，盾面印爪印纹章
+  - id: alipay
+    app: 支付宝
+    palette: gold
+    motif: 圆墩招财猫守卫坐在小金山上，怀里抱着发光金币
+  - id: taobao
+    app: 淘宝
+    palette: ember
+    motif: 圆墩小商人推着装满宝箱的小推车，车上插着促销小旗
+  - id: jd
+    app: 京东
+    palette: ember
+    motif: 圆墩小狗骑士举着长剑，剑柄缠着红色围巾
+  - id: douyin
+    app: 抖音
+    palette: arcane_purple
+    motif: 舞台聚光灯下的偶像小猫，身边飞舞发光音符
+  - id: kuaishou
+    app: 快手
+    palette: gold
+    motif: 圆墩摄影师小鸭举着老式摄影机，头顶补光灯
+  - id: xiaohongshu
+    app: 小红书
+    palette: arcane_purple
+    motif: 圆墩小书记官翻开攻略手册，手册发光悬浮
+  - id: bilibili
+    app: 哔哩哔哩
+    palette: arcane
+    motif: 圆角小电视棋子，屏幕里播放着迷你对战画面
+  - id: weibo
+    app: 微博
+    palette: ember
+    motif: 圆墩传令官小鸭举着大喇叭，声波化作星星
+  - id: baidu
+    app: 百度
+    palette: arcane
+    motif: 智者猫头鹰棋师戴着单片眼镜，爪边浮着水晶球
+  - id: amap
+    app: 高德地图
+    palette: jade
+    motif: 圆墩探险家小狐狸展开发光地图，指南针悬浮
+  - id: meituan
+    app: 美团
+    palette: ember
+    motif: 圆墩小厨师棋子端着能量餐盘，餐盘冒着热气
+  - id: dianping
+    app: 大众点评
+    palette: gold
+    motif: 美食评论家猫咪举着放大镜审视一颗星星糖果
+  - id: ctrip
+    app: 携程
+    palette: arcane
+    motif: 圆墩旅行青蛙棋子背着行囊，头顶纸飞机环绕
+  - id: rail12306
+    app: 铁路 12306
+    palette: arcane
+    motif: 圆墩小司机开着魔毯小火车，车头冒着星云烟
+  - id: dingtalk
+    app: 钉钉
+    palette: ember
+    motif: 圆墩号角官小狗吹响金色号角，号角飞出小闪电
+  - id: tencentmeeting
+    app: 腾讯会议
+    palette: arcane
+    motif: 军师猫头鹰棋师围着水晶圆桌，桌上浮着全息地图
+  - id: wps
+    app: WPS
+    palette: gold
+    motif: 学者小龙用尾巴卷着羽毛笔写战术卷轴
+  - id: neteasemusic
+    app: 网易云音乐
+    palette: arcane_purple
+    motif: 吟游诗人小鹿弹着竖琴，琴弦上站着发光音符
+  - id: qqmusic
+    app: QQ 音乐
+    palette: jade
+    motif: 一枚音乐水晶悬浮在圆墩小熊掌心发光
+  - id: iqiyi
+    app: 爱奇艺
+    palette: arcane_purple
+    motif: 观战小猫趴在水晶球上看球内迷你对战
+  - id: tencentvideo
+    app: 腾讯视频
+    palette: ember
+    motif: 圆墩小龙抱着爆米花桶看水晶球对战直播
+  - id: youku
+    app: 优酷
+    palette: gold
+    motif: 圆墩小狮子坐在VIP座椅上看魔镜播放画面
+  - id: zhihu
+    app: 知乎
+    palette: arcane
+    motif: 贤者猫头鹰在古董石碑前沉思，石碑刻着问号纹章
+  - id: toutiao
+    app: 今日头条
+    palette: ember
+    motif: 小记者飞鸟举着号外报纸俯冲降落，报纸印爪印头条
+  - id: pinduoduo
+    app: 拼多多
+    palette: ember
+    motif: 三只圆墩小胖墩叠罗汉，最上面举着金币
+  - id: didi
+    app: 滴滴出行
+    palette: gold
+    motif: 圆墩小骑士骑乘迷你小马驹，马儿戴星星鞍具
+  - id: honorofkings
+    app: 王者荣耀
+    palette: ember
+    motif: 冠军圆墩小胖龙高举金色奖杯，奖杯撒出星星
+  - id: yuanmeng
+    app: 元梦之星
+    palette: arcane_purple
+    motif: 梦境圆墩小胖龙睡在弯月上，月亮挂满小星星

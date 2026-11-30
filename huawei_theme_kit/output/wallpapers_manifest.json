@@ -1,0 +1,602 @@
+{
+  "dog_cloud_desktop": {
+    "theme": "云朵汪梦",
+    "kind": "desktop",
+    "seed": 1794849958908,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_cloud_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_cloud_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.1
+  },
+  "dog_cloud_mobile": {
+    "theme": "云朵汪梦",
+    "kind": "mobile",
+    "seed": 1794849980959,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_cloud_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_cloud_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.1
+  },
+  "dog_moon_desktop": {
+    "theme": "月夜守汪",
+    "kind": "desktop",
+    "seed": 1794849997025,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_moon_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_moon_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_moon_mobile": {
+    "theme": "月夜守汪",
+    "kind": "mobile",
+    "seed": 1794850019053,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_moon_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_moon_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "dog_garden_desktop": {
+    "theme": "草坪汪园",
+    "kind": "desktop",
+    "seed": 1794850035075,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_garden_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_garden_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_garden_mobile": {
+    "theme": "草坪汪园",
+    "kind": "mobile",
+    "seed": 1794850057103,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_garden_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_garden_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "dog_beach_desktop": {
+    "theme": "海滩汪游",
+    "kind": "desktop",
+    "seed": 1794850073125,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_beach_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_beach_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_beach_mobile": {
+    "theme": "海滩汪游",
+    "kind": "mobile",
+    "seed": 1794850095153,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_beach_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_beach_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "dog_space_desktop": {
+    "theme": "太空汪航",
+    "kind": "desktop",
+    "seed": 1794850111174,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_space_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_space_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_space_mobile": {
+    "theme": "太空汪航",
+    "kind": "mobile",
+    "seed": 1794850133203,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_space_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_space_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "dog_cafe_desktop": {
+    "theme": "咖啡汪桌",
+    "kind": "desktop",
+    "seed": 1794850149226,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_cafe_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_cafe_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_cafe_mobile": {
+    "theme": "咖啡汪桌",
+    "kind": "mobile",
+    "seed": 1794850171254,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_cafe_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_cafe_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "dog_autumn_desktop": {
+    "theme": "秋叶汪游",
+    "kind": "desktop",
+    "seed": 1794850187278,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_autumn_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_autumn_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_autumn_mobile": {
+    "theme": "秋叶汪游",
+    "kind": "mobile",
+    "seed": 1794850209306,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_autumn_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_autumn_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "dog_snow_desktop": {
+    "theme": "雪地汪脚印",
+    "kind": "desktop",
+    "seed": 1794850225327,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_snow_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_snow_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "dog_snow_mobile": {
+    "theme": "雪地汪脚印",
+    "kind": "mobile",
+    "seed": 1794850247355,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/dog_snow_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/dog_snow_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_town_desktop": {
+    "theme": "糖果小镇",
+    "kind": "desktop",
+    "seed": 1794934959224,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_town_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_town_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.1
+  },
+  "candy_town_mobile": {
+    "theme": "糖果小镇",
+    "kind": "mobile",
+    "seed": 1794934981275,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_town_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_town_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_sky_desktop": {
+    "theme": "棉花糖天空",
+    "kind": "desktop",
+    "seed": 1794934997297,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_sky_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_sky_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_sky_mobile": {
+    "theme": "棉花糖天空",
+    "kind": "mobile",
+    "seed": 1794935019326,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_sky_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_sky_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_macaron_desktop": {
+    "theme": "马卡龙午后",
+    "kind": "desktop",
+    "seed": 1794935035347,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_macaron_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_macaron_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_macaron_mobile": {
+    "theme": "马卡龙午后",
+    "kind": "mobile",
+    "seed": 31337,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_macaron_mobile_1080x2340_native_00002_.png",
+      "/root/ComfyUI/output/wallpapers/candy_macaron_mobile_1080x2340_00002_.png"
+    ],
+    "seconds": 26.1
+  },
+  "candy_icecream_desktop": {
+    "theme": "冰淇淋山谷",
+    "kind": "desktop",
+    "seed": 1794935073398,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_icecream_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_icecream_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_icecream_mobile": {
+    "theme": "冰淇淋山谷",
+    "kind": "mobile",
+    "seed": 1794935095426,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_icecream_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_icecream_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_choco_desktop": {
+    "theme": "巧克力瀑布",
+    "kind": "desktop",
+    "seed": 1794935111447,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_choco_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_choco_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_choco_mobile": {
+    "theme": "巧克力瀑布",
+    "kind": "mobile",
+    "seed": 1794935133475,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_choco_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_choco_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_donut_desktop": {
+    "theme": "甜甜圈泳池",
+    "kind": "desktop",
+    "seed": 1794935149498,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_donut_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_donut_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_donut_mobile": {
+    "theme": "甜甜圈泳池",
+    "kind": "mobile",
+    "seed": 1794935171527,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_donut_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_donut_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_forest_desktop": {
+    "theme": "棒棒糖森林",
+    "kind": "desktop",
+    "seed": 1794935187549,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_forest_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_forest_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_forest_mobile": {
+    "theme": "棒棒糖森林",
+    "kind": "mobile",
+    "seed": 1794935209580,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_forest_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_forest_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_night_desktop": {
+    "theme": "糖果星夜",
+    "kind": "desktop",
+    "seed": 1794935225603,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_night_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_night_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_night_mobile": {
+    "theme": "糖果星夜",
+    "kind": "mobile",
+    "seed": 1794935247631,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_night_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_night_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "arena_gold_desktop": {
+    "theme": "黄金棋盘竞技场",
+    "kind": "desktop",
+    "seed": 1795578125068,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_gold_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_gold_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.1
+  },
+  "arena_gold_mobile": {
+    "theme": "黄金棋盘竞技场",
+    "kind": "mobile",
+    "seed": 1795578147127,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_gold_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_gold_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 18.0
+  },
+  "arena_hex_desktop": {
+    "theme": "奥术水晶棋盘",
+    "kind": "desktop",
+    "seed": 1795578165155,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_hex_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_hex_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.2
+  },
+  "arena_hex_mobile": {
+    "theme": "奥术水晶棋盘",
+    "kind": "mobile",
+    "seed": 1795578187333,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_hex_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_hex_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 18.0
+  },
+  "arena_rest_desktop": {
+    "theme": "休息区毛绒窝",
+    "kind": "desktop",
+    "seed": 1795578205358,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_rest_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_rest_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.3
+  },
+  "arena_rest_mobile": {
+    "theme": "休息区毛绒窝",
+    "kind": "mobile",
+    "seed": 1795578227687,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_rest_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_rest_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 18.0
+  },
+  "arena_market_desktop": {
+    "theme": "补给市集",
+    "kind": "desktop",
+    "seed": 1795578245714,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_market_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_market_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.3
+  },
+  "arena_market_mobile": {
+    "theme": "补给市集",
+    "kind": "mobile",
+    "seed": 1795578267973,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_market_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_market_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 18.0
+  },
+  "arena_snow_desktop": {
+    "theme": "雪境棋盘",
+    "kind": "desktop",
+    "seed": 1795578285998,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_snow_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_snow_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "arena_snow_mobile": {
+    "theme": "雪境棋盘",
+    "kind": "mobile",
+    "seed": 1795578308029,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_snow_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_snow_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 18.0
+  },
+  "arena_night_desktop": {
+    "theme": "星夜观战台",
+    "kind": "desktop",
+    "seed": 1795578326053,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_night_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_night_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "arena_night_mobile": {
+    "theme": "星夜观战台",
+    "kind": "mobile",
+    "seed": 1795578348085,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/arena_night_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/arena_night_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 18.0
+  },
+  "meadow_day_desktop": {
+    "theme": "阳光草坪锤锤场",
+    "kind": "desktop",
+    "seed": 1795621365499,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/meadow_day_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/meadow_day_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.1
+  },
+  "meadow_day_mobile": {
+    "theme": "阳光草坪锤锤场",
+    "kind": "mobile",
+    "seed": 1795621387555,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/meadow_day_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/meadow_day_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "meadow_dusk_desktop": {
+    "theme": "晚霞锤锤场",
+    "kind": "desktop",
+    "seed": 1795621403596,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/meadow_dusk_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/meadow_dusk_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "meadow_dusk_mobile": {
+    "theme": "晚霞锤锤场",
+    "kind": "mobile",
+    "seed": 1795621425628,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/meadow_dusk_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/meadow_dusk_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "garden_flower_desktop": {
+    "theme": "花园锤锤",
+    "kind": "desktop",
+    "seed": 1795621441653,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/garden_flower_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/garden_flower_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "garden_flower_mobile": {
+    "theme": "花园锤锤",
+    "kind": "mobile",
+    "seed": 1795621463682,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/garden_flower_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/garden_flower_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "farm_fruit_desktop": {
+    "theme": "果园锤锤",
+    "kind": "desktop",
+    "seed": 1795621479704,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/farm_fruit_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/farm_fruit_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "farm_fruit_mobile": {
+    "theme": "果园锤锤",
+    "kind": "mobile",
+    "seed": 1795621501734,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/farm_fruit_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/farm_fruit_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "snow_field_desktop": {
+    "theme": "雪地锤锤",
+    "kind": "desktop",
+    "seed": 1795621517759,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/snow_field_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/snow_field_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "snow_field_mobile": {
+    "theme": "雪地锤锤",
+    "kind": "mobile",
+    "seed": 1795621539792,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/snow_field_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/snow_field_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "beach_sand_desktop": {
+    "theme": "沙滩锤锤",
+    "kind": "desktop",
+    "seed": 1795621555817,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/beach_sand_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/beach_sand_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "beach_sand_mobile": {
+    "theme": "沙滩锤锤",
+    "kind": "mobile",
+    "seed": 1795621577849,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/beach_sand_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/beach_sand_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.2
+  },
+  "night_glow_desktop": {
+    "theme": "星夜锤锤",
+    "kind": "desktop",
+    "seed": 1795621594052,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/night_glow_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/night_glow_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "night_glow_mobile": {
+    "theme": "星夜锤锤",
+    "kind": "mobile",
+    "seed": 1795621616083,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/night_glow_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/night_glow_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.0
+  },
+  "candy_meadow_desktop": {
+    "theme": "糖果草地",
+    "kind": "desktop",
+    "seed": 1795621632107,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_meadow_desktop_3120_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_meadow_desktop_3120_00001_.png"
+    ],
+    "seconds": 22.0
+  },
+  "candy_meadow_mobile": {
+    "theme": "糖果草地",
+    "kind": "mobile",
+    "seed": 1795621654138,
+    "outputs": [
+      "/root/ComfyUI/output/wallpapers/candy_meadow_mobile_1080x2340_native_00001_.png",
+      "/root/ComfyUI/output/wallpapers/candy_meadow_mobile_1080x2340_00001_.png"
+    ],
+    "seconds": 16.1
+  }
+}

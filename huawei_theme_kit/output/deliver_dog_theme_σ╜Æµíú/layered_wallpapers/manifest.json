@@ -1,0 +1,146 @@
+[
+  {
+    "theme": "dog_cloud",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cloud_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cloud_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cloud_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 460732
+  },
+  {
+    "theme": "dog_cloud",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cloud_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cloud_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cloud_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 484171
+  },
+  {
+    "theme": "dog_moon",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_moon_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_moon_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_moon_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 505099
+  },
+  {
+    "theme": "dog_moon",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_moon_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_moon_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_moon_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 513658
+  },
+  {
+    "theme": "dog_garden",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_garden_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_garden_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_garden_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 565348
+  },
+  {
+    "theme": "dog_garden",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_garden_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_garden_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_garden_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 576816
+  },
+  {
+    "theme": "dog_beach",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_beach_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_beach_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_beach_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 607023
+  },
+  {
+    "theme": "dog_beach",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_beach_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_beach_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_beach_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 619655
+  },
+  {
+    "theme": "dog_space",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_space_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_space_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_space_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 631799
+  },
+  {
+    "theme": "dog_space",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_space_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_space_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_space_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 646701
+  },
+  {
+    "theme": "dog_cafe",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cafe_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cafe_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cafe_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 631512
+  },
+  {
+    "theme": "dog_cafe",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cafe_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cafe_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_cafe_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 646289
+  },
+  {
+    "theme": "dog_autumn",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_autumn_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_autumn_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_autumn_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 629218
+  },
+  {
+    "theme": "dog_autumn",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_autumn_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_autumn_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_autumn_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 645270
+  },
+  {
+    "theme": "dog_snow",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_snow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_snow_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_snow_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 510953
+  },
+  {
+    "theme": "dog_snow",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_snow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_snow_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/dog_snow_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 527293
+  }
+]

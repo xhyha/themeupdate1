@@ -1,0 +1,92 @@
+[
+  {
+    "id": "cat_cloud_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/cat_cloud_00001_.png",
+    "size": [
+      770,
+      566
+    ],
+    "bg": [
+      233,
+      71,
+      190
+    ],
+    "coverage": 0.578,
+    "bytes": 397009
+  },
+  {
+    "id": "fish_gold_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/fish_gold_00001_.png",
+    "size": [
+      715,
+      626
+    ],
+    "bg": [
+      237,
+      61,
+      188
+    ],
+    "coverage": 0.534,
+    "bytes": 485908
+  },
+  {
+    "id": "kitten_orange_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/kitten_orange_00001_.png",
+    "size": [
+      615,
+      713
+    ],
+    "bg": [
+      247,
+      56,
+      172
+    ],
+    "coverage": 0.702,
+    "bytes": 439794
+  },
+  {
+    "id": "kitten_white_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/kitten_white_00001_.png",
+    "size": [
+      495,
+      705
+    ],
+    "bg": [
+      228,
+      79,
+      167
+    ],
+    "coverage": 0.525,
+    "bytes": 496716
+  },
+  {
+    "id": "paw_pink_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/paw_pink_00001_.png",
+    "size": [
+      763,
+      649
+    ],
+    "bg": [
+      237,
+      51,
+      182
+    ],
+    "coverage": 0.477,
+    "bytes": 430998
+  },
+  {
+    "id": "yarn_ball_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/elements/yarn_ball_00001_.png",
+    "size": [
+      620,
+      678
+    ],
+    "bg": [
+      232,
+      64,
+      176
+    ],
+    "coverage": 0.553,
+    "bytes": 776629
+  }
+]

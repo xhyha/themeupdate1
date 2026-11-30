@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交互演示 · 捏捏软体 &amp; 好运玄学</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #101418; color: #e8eaed; padding: 32px;
+         font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+  h1 { font-size: 24px; font-weight: 600; }
+  .sub { color: #9aa0a6; margin: 8px 0 30px; font-size: 13px; line-height: 1.7; }
+  .row { display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start; }
+  .phone { width: 350px; height: 758px; border-radius: 42px; padding: 10px;
+           background: #1c2126; box-shadow: 0 22px 55px rgba(0,0,0,.55);
+           position: relative; overflow: hidden; flex: none; }
+  .screen { position: absolute; inset: 10px; border-radius: 34px; overflow: hidden;
+            background-size: cover; background-position: center; cursor: pointer; }
+  .cap { margin-top: 12px; font-size: 14px; color: #c8ccd0; text-align: center;
+         line-height: 1.6; }
+  .cap b { display: block; color: #e8eaed; font-size: 15px; margin-bottom: 2px; }
+  .tag { position: absolute; top: 14px; left: 50%; transform: translateX(-50%);
+         background: rgba(0,0,0,.45); color: #fff; font-size: 11px;
+         padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
+  /* 软体挤压交互 */
+  .squish-anim { animation: squish .45s cubic-bezier(.34,1.56,.64,1); }
+  @keyframes squish {
+    0% { transform: scale(1,1); }
+    35% { transform: scale(1.12,0.78); }
+    65% { transform: scale(0.94,1.1); }
+    100% { transform: scale(1,1); }
+  }
+  .dent { position: absolute; width: 90px; height: 60px; border-radius: 50%;
+          background: radial-gradient(ellipse at center,
+            rgba(0,0,0,.28) 0%, rgba(0,0,0,.12) 45%, transparent 70%);
+          pointer-events: none;
+          animation: dentpop .7s ease-out forwards; }
+  @keyframes dentpop {
+    0% { transform: scale(.3); opacity: 0; }
+    40% { transform: scale(1.05); opacity: 1; }
+    100% { transform: scale(1); opacity: 0; }
+  }
+  .squish-icon { position: absolute; width: 84px; border-radius: 26px;
+                 box-shadow: 0 8px 18px rgba(0,0,0,.3); cursor: pointer;
+                 transition: transform .18s cubic-bezier(.34,1.56,.64,1); }
+  .squish-icon:hover { transform: scale(1.08); }
+  .squish-icon.sq { animation: squish .45s cubic-bezier(.34,1.56,.64,1); }
+  /* 锦鲤 */
+  .screen video { width: 100%; height: 100%; object-fit: cover; }
+  .persim { position: absolute; width: 56px; pointer-events: none;
+            filter: drop-shadow(0 6px 10px rgba(0,0,0,.25));
+            animation: persimfall 1.7s cubic-bezier(.45,.05,.7,.5) forwards; }
+  @keyframes persimfall {
+    0% { transform: translateY(-70px) rotate(-8deg); opacity: 0; }
+    12% { opacity: 1; }
+    100% { transform: translateY(820px) rotate(105deg); opacity: .85; }
+  }
+  .panel { margin-top: 34px; background: #161b20; border-radius: 20px; padding: 22px; }
+  .panel h2 { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
+  .panel p { color: #9aa0a6; font-size: 13px; line-height: 1.8; }
+  .pass { color: #7ee2a8; font-weight: 600; }
+</style>
+</head>
+<body>
+  <h1>交互演示 · 捏捏软体 &amp; 好运玄学</h1>
+  <div class="sub">点击屏幕体验：左——软体被捏会变形回弹；右——锦鲤游动的动态壁纸，点击掉金币。全部素材为本地 AI 原创生成，已通过 VLM 版权自动审核。</div>
+
+  <div class="row">
+    <div>
+      <div class="phone">
+        <div class="screen" id="squishy" style="background-image:url('assets_demo/squishy_wall.png')">
+          <img class="squish-icon" src="assets_demo/icon_1_00001_.png" style="left:20px;top:140px" title="点我">
+          <img class="squish-icon" src="assets_demo/icon_2_00001_.png" style="right:24px;top:300px" title="点我">
+          <img class="squish-icon" src="assets_demo/icon_3_00001_.png" style="left:30px;bottom:130px" title="点我">
+        </div>
+      </div>
+      <div class="cap"><b>捏捏软体 · 解压世界（点击屏幕任意位置）</b>
+        软体建筑出现按压凹陷回弹，图标 Q 弹变形——对应鸿蒙 7「3D 软体」交互形态</div>
+    </div>
+
+    <div>
+      <div class="phone">
+        <div class="screen" id="fortune">
+          <video src="assets_demo/koi_live.mp4" autoplay loop muted playsinline></video>
+          <div class="tag">锦鲤动态壁纸 · 18s 无缝循环 · 点击屏幕柿子落下</div>
+        </div>
+      </div>
+      <div class="cap"><b>好运玄学 · 锦鲤会游动</b>
+        5B 图生视频：锦鲤游动、柿子从枝头飘落、铜钱漂浮（点击屏幕试试）（5B 版更稳，此为对比优选）</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>IP 防侵权自动审核</h2>
+    <p>全部 <span class="pass">84 项</span>素材（30 图标 + 16 壁纸 + 10 卡片 + 28 演示素材）
+       已由本地 Qwen3-VL 逐张审核：识别知名 IP 角色 / 品牌 logo / 商标 / 真人肖像。</p>
+    <p>审核结果：<span class="pass">83 项干净通过</span>；
+       <span style="color:#ffb4b4">1 项命中</span>——马卡龙壁纸中毛绒小狗带有三丽鸥「布丁狗」风格特征，
+       <b>已判定为侵权风险并重新生成替换</b>（纯甜品静物版，复检 confidence: high 通过）。</p>
+    <p>后续批次已将「卡通角色 / 玩偶形象 / 三丽鸥风格 / 知名 IP 角色」加入生成负向词，
+       从源头降低 IP 风险；ip_check.py 已纳入 run_all.sh 流程，每次生产自动过审。</p>
+  </div>
+
+<script>
+  // 捏捏：点击屏幕 -> 凹陷回弹 + 整屏轻微挤压
+  const sq = document.getElementById('squishy');
+  sq.addEventListener('click', (e) => {
+    const r = sq.getBoundingClientRect();
+    const d = document.createElement('div');
+    d.className = 'dent';
+    d.style.left = (e.clientX - r.left - 45) + 'px';
+    d.style.top = (e.clientY - r.top - 30) + 'px';
+    sq.appendChild(d);
+    setTimeout(() => d.remove(), 750);
+    sq.style.transform = 'scale(0.985,0.96)';
+    setTimeout(() => { sq.style.transform = 'scale(1,1)'; }, 130);
+  });
+  // 图标点击 Q 弹
+  document.querySelectorAll('.squish-icon').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.stopPropagation();
+      el.classList.remove('sq'); void el.offsetWidth; el.classList.add('sq');
+    });
+  });
+  // 好运：点击柿子从顶部飘落
+  const fo = document.getElementById('fortune');
+  fo.addEventListener('click', (e) => {
+    const r = fo.getBoundingClientRect();
+    const m = document.createElement('img');
+    m.className = 'persim'; m.src = 'assets_demo/persimmon_fortune.png';
+    m.style.left = (e.clientX - r.left - 28 + (Math.random()*36-18)) + 'px';
+    fo.appendChild(m);
+    setTimeout(() => m.remove(), 1750);
+  });
+</script>
+</body>
+</html>

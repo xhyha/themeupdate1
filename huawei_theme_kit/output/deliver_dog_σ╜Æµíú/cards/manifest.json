@@ -1,0 +1,92 @@
+[
+  {
+    "id": "clock_bone_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/clock_bone_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 495265
+  },
+  {
+    "id": "clock_house_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/clock_house_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 481720
+  },
+  {
+    "id": "clock_paw_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/clock_paw_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 579501
+  },
+  {
+    "id": "clock_sleep_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/clock_sleep_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 459993
+  },
+  {
+    "id": "clock_tall_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/clock_tall_00001_.png",
+    "size": [
+      640,
+      1280
+    ],
+    "bytes": 1030633
+  },
+  {
+    "id": "gallery_tall_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/gallery_tall_00001_.png",
+    "size": [
+      640,
+      1280
+    ],
+    "bytes": 931723
+  },
+  {
+    "id": "music_headset_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/music_headset_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 456817
+  },
+  {
+    "id": "weather_rain_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/weather_rain_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 405365
+  },
+  {
+    "id": "weather_sun_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/weather_sun_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 462809
+  },
+  {
+    "id": "weather_tall_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/weather_tall_00001_.png",
+    "size": [
+      640,
+      1280
+    ],
+    "bytes": 882010
+  }
+]

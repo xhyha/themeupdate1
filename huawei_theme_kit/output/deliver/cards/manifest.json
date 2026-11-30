@@ -1,0 +1,83 @@
+[
+  {
+    "id": "arena_tall_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/arena_tall_00001_.png",
+    "size": [
+      640,
+      1280
+    ],
+    "bytes": 853720
+  },
+  {
+    "id": "battle_tall_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/battle_tall_00001_.png",
+    "size": [
+      640,
+      1280
+    ],
+    "bytes": 860668
+  },
+  {
+    "id": "item_hammer_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/item_hammer_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 393251
+  },
+  {
+    "id": "mole_nurse_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/mole_nurse_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 411823
+  },
+  {
+    "id": "mole_sleep_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/mole_sleep_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 411458
+  },
+  {
+    "id": "night_tall_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/night_tall_00001_.png",
+    "size": [
+      640,
+      1280
+    ],
+    "bytes": 908273
+  },
+  {
+    "id": "score_bronze_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/score_bronze_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 439625
+  },
+  {
+    "id": "score_gold_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/score_gold_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 403870
+  },
+  {
+    "id": "score_silver_00001_",
+    "file": "/root/huawei_theme_kit/output/deliver/cards/score_silver_00001_.png",
+    "size": [
+      640,
+      640
+    ],
+    "bytes": 406535
+  }
+]

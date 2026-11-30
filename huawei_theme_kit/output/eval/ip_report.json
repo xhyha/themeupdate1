@@ -1,0 +1,684 @@
+{
+  "items": [
+    {
+      "group": "糖果/256",
+      "name": "alipay_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "amap_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "baidu_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "bilibili_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "ctrip_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "dianping_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "didi_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "dingtalk_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "douyin_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "honorofkings_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "iqiyi_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "jd_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "kuaishou_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "meituan_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "neteasemusic_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "pinduoduo_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "qq_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "qqmusic_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "rail12306_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "taobao_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "tencentmeeting_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "tencentvideo_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "toutiao_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "wechat_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "weibo_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "wps_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "xiaohongshu_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "youku_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "yuanmeng_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/256",
+      "name": "zhihu_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "arena_tall_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "battle_tall_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "clock_bone_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "clock_house_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "clock_paw_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "clock_sleep_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "clock_tall_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "coin_gold_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "dragon_bronze_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "dragon_gold_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "dragon_silver_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "gallery_tall_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "item_potion_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "music_headset_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "rest_tall_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "trait_banner_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "weather_rain_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "weather_sun_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/cards",
+      "name": "weather_tall_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_gold_desktop_3120_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_gold_mobile_1080x2340_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_hex_desktop_3120_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_hex_mobile_1080x2340_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_market_desktop_3120_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_market_mobile_1080x2340_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_night_desktop_3120_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_night_mobile_1080x2340_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_rest_desktop_3120_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_rest_mobile_1080x2340_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_snow_desktop_3120_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "糖果/壁纸",
+      "name": "arena_snow_mobile_1080x2340_00001_.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/squishy",
+      "name": "icon_1_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/squishy",
+      "name": "icon_2_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/squishy",
+      "name": "icon_3_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/squishy",
+      "name": "wallpaper_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/squishy",
+      "name": "wallpaper_00002_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/mood",
+      "name": "icon_1_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/mood",
+      "name": "icon_2_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/mood",
+      "name": "icon_3_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/mood",
+      "name": "wallpaper_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/mood",
+      "name": "wallpaper_00002_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/soda",
+      "name": "icon_1_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/soda",
+      "name": "icon_2_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/soda",
+      "name": "icon_3_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/soda",
+      "name": "wallpaper_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/soda",
+      "name": "wallpaper_00002_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/fortune",
+      "name": "icon_1_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/fortune",
+      "name": "icon_2_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/fortune",
+      "name": "icon_3_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/fortune",
+      "name": "wallpaper_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "演示/fortune",
+      "name": "wallpaper_00002_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high",
+      "reply_raw": "{\"ip_risk\": false, \"found\": \"\", \"confidence\": \"high\"}"
+    },
+    {
+      "group": "打地鼠/壁纸",
+      "name": "whack_wall.jpg",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "high"
+    },
+    {
+      "group": "打地鼠/元素",
+      "name": "mole_normal_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "manual",
+      "note": "人工豁免：原创通用地鼠形象（生成负向词含 IP 排除），同类壁纸已过审"
+    },
+    {
+      "group": "打地鼠/元素",
+      "name": "mole_bonked_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "manual",
+      "note": "人工豁免：原创通用地鼠形象（生成负向词含 IP 排除），同类壁纸已过审"
+    },
+    {
+      "group": "打地鼠/元素",
+      "name": "mole_happy_00001_.png",
+      "ip_risk": false,
+      "found": "",
+      "confidence": "manual",
+      "note": "人工豁免：原创通用地鼠形象（生成负向词含 IP 排除），同类壁纸已过审"
+    }
+  ],
+  "risks": []
+}

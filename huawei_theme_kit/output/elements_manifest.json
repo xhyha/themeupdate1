@@ -1,0 +1,174 @@
+{
+  "paw_peach": {
+    "subject": "3D 卡通狗爪肉垫",
+    "seed": 1794849522366,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/paw_peach_00001_.png"
+    ],
+    "seconds": 42.3
+  },
+  "puppy_golden": {
+    "subject": "3D 毛绒金毛小狗坐姿玩偶",
+    "seed": 777889,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/puppy_golden_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "puppy_corgi": {
+    "subject": "3D 毛绒柯基坐姿玩偶",
+    "seed": 1794849570661,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/puppy_corgi_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "bone_plush": {
+    "subject": "3D 毛绒骨头玩具",
+    "seed": 1794849576670,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/bone_plush_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "collar_bell": {
+    "subject": "3D 狗项圈铃铛",
+    "seed": 1794849582678,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/collar_bell_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "doghouse": {
+    "subject": "3D 迷你毛绒狗屋",
+    "seed": 1794849588689,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/doghouse_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "donut_strawberry": {
+    "subject": "3D 草莓糖霜甜甜圈",
+    "seed": 1794933894621,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/donut_strawberry_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "lollipop_spiral": {
+    "subject": "3D 螺旋棒棒糖",
+    "seed": 1794933900655,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/lollipop_spiral_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "cupcake_cherry": {
+    "subject": "3D 樱桃纸杯蛋糕",
+    "seed": 1794933906665,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/cupcake_cherry_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "macaron_stack": {
+    "subject": "3D 马卡龙三叠塔",
+    "seed": 556,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/macaron_stack_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "candy_cane": {
+    "subject": "3D 拐杖糖",
+    "seed": 1794933918687,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/candy_cane_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "gummy_bear": {
+    "subject": "3D 软糖小熊",
+    "seed": 1794933924696,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/gummy_bear_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "coin_pile": {
+    "subject": "3D 金币堆",
+    "seed": 43,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/coin_pile_00002_.png"
+    ],
+    "seconds": 22.1
+  },
+  "treasure_chest": {
+    "subject": "3D 宝箱",
+    "seed": 1795578052572,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/treasure_chest_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "chubby_dragon": {
+    "subject": "3D Q 版圆墩小胖龙坐姿",
+    "seed": 1795578058609,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/chubby_dragon_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "mana_crystal": {
+    "subject": "3D 能量水晶",
+    "seed": 1795578064620,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/mana_crystal_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "star_three": {
+    "subject": "3D 三星评级星星组",
+    "seed": 1795578070632,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/star_three_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "hex_tile": {
+    "subject": "3D 发光六边形棋盘格",
+    "seed": 1795578076644,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/hex_tile_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "hammer_plush": {
+    "subject": "3D 毛绒木锤玩具",
+    "error": "等待超时: 834a1acd-2b3e-4cf5-82dc-31d6d7fc067a"
+  },
+  "grass_hole": {
+    "subject": "3D 草地洞口",
+    "seed": 1795620531468,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/grass_hole_00001_.png"
+    ],
+    "seconds": 262.2
+  },
+  "star_gold": {
+    "subject": "3D 金色星星",
+    "seed": 1795620793661,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/star_gold_00001_.png"
+    ],
+    "seconds": 6.0
+  },
+  "coin_gold": {
+    "subject": "3D 金币",
+    "seed": 1795620799675,
+    "outputs": [
+      "/root/ComfyUI/output/elements/master/coin_gold_00001_.png"
+    ],
+    "seconds": 6.0
+  }
+}

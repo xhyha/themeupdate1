@@ -1,0 +1,41 @@
+{
+  "name": "锤锤乐 · 萌地鼠打地鼠",
+  "author": "ComfyUI 主题工坊",
+  "version": "1.1.0",
+  "description": "可爱糖果甜品主题：阳光草坪锤锤场 / 棉花糖天空 / 冰淇淋山谷等 8 款治愈系壁纸，软萌萌地鼠游戏图标，共 8 张桌面壁纸、8 张锁屏、30 个三方应用图标，附 3D 地鼠分层壁纸与百变卡片（背景层+前景层，支持视差）。",
+  "preview": [
+    "preview_desktop.jpg",
+    "preview_lock.jpg"
+  ],
+  "wallpaper_count": 2,
+  "lockscreen_count": 1,
+  "icon_count": 30,
+  "layered_wallpaper": [
+    {
+      "theme": "meadow_day",
+      "background": "layered/meadow_day_bg.png",
+      "foreground": "layered/meadow_day_fg.png",
+      "merged": "layered/meadow_day_merged.jpg",
+      "size": [
+        1080,
+        2340
+      ]
+    }
+  ],
+  "versatile_cards": {
+    "dir": "cards",
+    "count": 9,
+    "sizes": [
+      "2x2(640x640)",
+      "2x4(640x1280)"
+    ],
+    "styles": [
+      "时钟x4",
+      "天气x2",
+      "音乐x1",
+      "相册x1",
+      "竖版x3"
+    ]
+  },
+  "generated_by": "ComfyUI（Qwen-Image 2.1 + Wan 2.2）"
+}

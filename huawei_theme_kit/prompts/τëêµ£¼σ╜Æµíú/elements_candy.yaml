@@ -1,0 +1,47 @@
+# 3D 装饰元素提示词（分层壁纸前景层素材 · 糖果甜品风格）
+#
+# 生成方式：复用 icon_master.json 工作流（居中主体 + 纯色背景），
+# scripts/batch_elements.py 逐个生成母版，
+# scripts/postprocess_elements.py 抠掉背景输出透明 PNG。
+
+style: |
+  3D 渲染可爱糖果甜品装饰元素，{subject}。
+  {detail}
+  糖霜质感与奶油光泽，软糯弹润，色彩饱满但不刺眼，软萌治愈，
+  悬浮在画面正中，占画面约 60%，纯绿色背景（#00FF00 平涂），
+  无地面，无投影，无其他物体，单个主体，居中构图，无文字，无水印。
+
+negative: >
+  低分辨率，模糊，噪点，多个主体，复杂背景，投影，地面，阴影投射，文字，水印，
+  裁切，变形，恐怖，脏边，油腻感
+
+elements:
+  - id: donut_strawberry
+    subject: 3D 草莓糖霜甜甜圈
+    detail: 粉色糖霜淋漓，撒满彩色糖珠与糖针，面包胚金黄松软
+  - id: lollipop_spiral
+    subject: 3D 螺旋棒棒糖
+    detail: 草莓粉与奶白双色螺旋纹，糖体晶莹剔透带高光，白色糖棍系蝴蝶结
+  - id: cupcake_cherry
+    subject: 3D 樱桃纸杯蛋糕
+    detail: 奶油漩涡裱花顶插一颗亮面樱桃，蛋糕胚条纹清晰，纸托糖霜纹
+  - id: macaron_stack
+    subject: 3D 马卡龙三叠塔
+    detail: 草莓粉与香草黄两枚马卡龙上下叠放，草莓奶油夹心微微溢出，外壳光滑带裙边，顶部撒一点金珠糖
+  - id: candy_cane
+    subject: 3D 拐杖糖
+    detail: 经典红白螺旋纹拐杖糖，糖体透亮，弯钩圆润，缎带蝴蝶结
+  - id: gummy_bear
+    subject: 3D 软糖小熊
+    detail: 果冻质感的半透明软糖小熊，草莓红，圆耳朵圆肚皮，内里透光
+
+# 前景合成时元素与壁纸主题的搭配
+pairing:
+  candy_town:    [donut_strawberry, lollipop_spiral, cupcake_cherry]
+  candy_sky:     [lollipop_spiral, macaron_stack, donut_strawberry]
+  candy_macaron: [macaron_stack, cupcake_cherry, candy_cane]
+  candy_icecream: [cupcake_cherry, macaron_stack, donut_strawberry]
+  candy_choco:   [donut_strawberry, candy_cane, gummy_bear]
+  candy_donut:   [donut_strawberry, gummy_bear, lollipop_spiral]
+  candy_forest:  [lollipop_spiral, candy_cane, gummy_bear]
+  candy_night:   [gummy_bear, candy_cane, macaron_stack]

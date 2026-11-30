@@ -1,0 +1,162 @@
+[
+  {
+    "key": "mate60_pro",
+    "label": "Mate 60 Pro",
+    "size": [
+      2772,
+      1344
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/mate60_pro_2772x1344.jpg",
+    "bytes": 482024
+  },
+  {
+    "key": "pura90_pro",
+    "label": "Pura 90 Pro / Pura 70 Pro",
+    "size": [
+      2848,
+      1312
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/pura90_pro_2848x1312.jpg",
+    "bytes": 470959
+  },
+  {
+    "key": "mate60",
+    "label": "Mate 60",
+    "size": [
+      2720,
+      1260
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/mate60_2720x1260.jpg",
+    "bytes": 445465
+  },
+  {
+    "key": "pura90",
+    "label": "Pura 90",
+    "size": [
+      2640,
+      1208
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/pura90_2640x1208.jpg",
+    "bytes": 417773
+  },
+  {
+    "key": "nova13_pro",
+    "label": "nova 13 Pro",
+    "size": [
+      2776,
+      1224
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/nova13_pro_2776x1224.jpg",
+    "bytes": 431653
+  },
+  {
+    "key": "nova12",
+    "label": "nova 12",
+    "size": [
+      2712,
+      1224
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/nova12_2712x1224.jpg",
+    "bytes": 427993
+  },
+  {
+    "key": "nova11",
+    "label": "nova 11",
+    "size": [
+      2664,
+      1200
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/nova11_2664x1200.jpg",
+    "bytes": 415212
+  },
+  {
+    "key": "pocket2",
+    "label": "Pocket 2（折叠小屏）",
+    "size": [
+      2790,
+      1188
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/pocket2_2790x1188.jpg",
+    "bytes": 420313
+  },
+  {
+    "key": "matex5_inner",
+    "label": "Mate X5（折叠屏内屏）",
+    "size": [
+      2496,
+      2224
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/matex5_inner_2496x2224.jpg",
+    "bytes": 808959
+  },
+  {
+    "key": "matex5_outer",
+    "label": "Mate X5（折叠屏外屏）",
+    "size": [
+      2208,
+      2480
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/matex5_outer_2208x2480.jpg",
+    "bytes": 850001
+  },
+  {
+    "key": "matex6_inner",
+    "label": "Mate X6（折叠屏内屏）",
+    "size": [
+      2496,
+      2224
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/matex6_inner_2496x2224.jpg",
+    "bytes": 808959
+  },
+  {
+    "key": "畅享70",
+    "label": "畅享 70（入门）",
+    "size": [
+      1600,
+      720
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/畅享70_1600x720.jpg",
+    "bytes": 189530
+  },
+  {
+    "key": "matepad_pro12",
+    "label": "MatePad Pro 12.2（平板横屏）",
+    "size": [
+      2800,
+      1840
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/matepad_pro12_2800x1840.jpg",
+    "bytes": 683752
+  },
+  {
+    "key": "matepad_air",
+    "label": "MatePad Air（平板横屏）",
+    "size": [
+      3000,
+      1960
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/matepad_air_3000x1960.jpg",
+    "bytes": 753030
+  },
+  {
+    "key": "watch_gt5",
+    "label": "WATCH GT5（表盘方）",
+    "size": [
+      466,
+      466
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/watch_gt5_466x466.jpg",
+    "bytes": 64633
+  },
+  {
+    "key": "watch_ultimate",
+    "label": "WATCH Ultimate（表盘方）",
+    "size": [
+      466,
+      466
+    ],
+    "file": "output/deliver_demo/wallpaper_sizes/watch_ultimate_466x466.jpg",
+    "bytes": 64633
+  }
+]

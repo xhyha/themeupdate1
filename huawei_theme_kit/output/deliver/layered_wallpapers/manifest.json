@@ -1,0 +1,146 @@
+[
+  {
+    "theme": "meadow_day",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_day_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_day_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_day_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 755255
+  },
+  {
+    "theme": "meadow_day",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_day_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_day_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_day_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 749648
+  },
+  {
+    "theme": "meadow_dusk",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_dusk_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_dusk_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_dusk_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 683903
+  },
+  {
+    "theme": "meadow_dusk",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_dusk_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_dusk_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/meadow_dusk_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 662150
+  },
+  {
+    "theme": "garden_flower",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/garden_flower_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/garden_flower_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/garden_flower_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 831233
+  },
+  {
+    "theme": "garden_flower",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/garden_flower_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/garden_flower_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/garden_flower_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 824683
+  },
+  {
+    "theme": "farm_fruit",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/farm_fruit_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/farm_fruit_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/farm_fruit_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 854765
+  },
+  {
+    "theme": "farm_fruit",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/farm_fruit_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/farm_fruit_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/farm_fruit_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 858496
+  },
+  {
+    "theme": "snow_field",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/snow_field_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/snow_field_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/snow_field_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 509721
+  },
+  {
+    "theme": "snow_field",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/snow_field_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/snow_field_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/snow_field_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 506777
+  },
+  {
+    "theme": "beach_sand",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/beach_sand_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/beach_sand_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/beach_sand_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 762478
+  },
+  {
+    "theme": "beach_sand",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/beach_sand_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/beach_sand_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/beach_sand_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 759464
+  },
+  {
+    "theme": "night_glow",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/night_glow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/night_glow_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/night_glow_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 560527
+  },
+  {
+    "theme": "night_glow",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/night_glow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/night_glow_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/night_glow_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 546551
+  },
+  {
+    "theme": "candy_meadow",
+    "style": "cluster",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/candy_meadow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/candy_meadow_mobile_fg.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/candy_meadow_mobile_merged.jpg",
+    "quality": 94,
+    "bytes": 641264
+  },
+  {
+    "theme": "candy_meadow",
+    "style": "arc",
+    "bg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/candy_meadow_mobile_bg.png",
+    "fg": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/candy_meadow_mobile_fg_arc.png",
+    "merged": "/root/huawei_theme_kit/output/deliver/layered_wallpapers/candy_meadow_mobile_merged_arc.jpg",
+    "quality": 94,
+    "bytes": 649825
+  }
+]
